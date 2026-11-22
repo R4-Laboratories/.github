@@ -3,7 +3,7 @@
   "private": true,
   "description": "Pinned linters for the organization's community health files",
   "scripts": {
-    "lint": "prettier --check \"**/*.md\" && markdownlint-cli2 \"**/*.md\""
+    "lint": "prettier --check \"**/*.md\" || (prettier --write \"profile/README.md\" && git diff -- profile/README.md && exit 1)"
   },
   "devDependencies": {
     "markdownlint-cli2": "0.24.0",

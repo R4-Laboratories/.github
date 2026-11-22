@@ -48,7 +48,15 @@ for the complete requirements matrix.
 
 ## Operating Model, Conformance, and Change Evidence
 
-The [organization-wide operating model](governance/OPERATING_MODEL.md) documents how these Foundation rules combine with accepted repository governance, Qortara checks, the template contract and actual GitHub controls. For observable implementation status use [conformance reporting](governance/CONFORMANCE_REPORTING.md). For governance, CI and ruleset changes, capture prior behavior, post-merge verification and ROI using the [change-impact template](governance/CHANGE_IMPACT_TEMPLATE.md). These documents are reporting aids, not policy amendments or substitutions for effective branch protection.
+The [organization-wide operating model](governance/OPERATING_MODEL.md) documents
+how these Foundation rules combine with accepted repository governance, Qortara
+checks, the template contract and actual GitHub controls. For observable
+implementation status use
+[conformance reporting](governance/CONFORMANCE_REPORTING.md). For governance, CI
+and ruleset changes, capture prior behavior, post-merge verification and ROI
+using the [change-impact template](governance/CHANGE_IMPACT_TEMPLATE.md). These
+documents are reporting aids, not policy amendments or substitutions for
+effective branch protection.
 
 ## Branch Protection
 

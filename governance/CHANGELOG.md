@@ -4,7 +4,7 @@ All source-verified changes to the UOR Foundation Governance Framework are
 documented here. The active [Framework v2.2](GOVERNANCE.md) remains the policy
 authority; this history is not a substitute for an accepted owner decision.
 
-## [2.2] - 2026-11-15
+## [2.2] — 2026-11-15
 
 ### Changed
 

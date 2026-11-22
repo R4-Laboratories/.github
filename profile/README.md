@@ -9,7 +9,8 @@ approval.
 [![Governance](https://img.shields.io/badge/policy-governance-718096)](../governance/GOVERNANCE.md)
 [![Security reporting](https://img.shields.io/badge/security-reporting-718096)](../SECURITY.md)
 
-[Repository map](#repository-map) · [Contributing](#governance-and-participation)
+[Repository map](#repository-map) ·
+[Contributing](#governance-and-participation)
 
 The UOR Foundation stewards the Universal Object Reference (UOR) framework and
 supports related open-source projects.
@@ -72,9 +73,8 @@ status.
 - [UOR-MATMUL](https://github.com/UOR-Foundation/uor-matmul): matrix
   multiplication library and its exactness/conformance evidence.
 - [MCP](https://github.com/UOR-Foundation/mcp) and
-  [LexLean MCP](https://github.com/UOR-Foundation/lexlean-mcp): modeled
-  protocol core and LexLean tool interface; consult each project's conformance
-  status.
+  [LexLean MCP](https://github.com/UOR-Foundation/lexlean-mcp): modeled protocol
+  core and LexLean tool interface; consult each project's conformance status.
 
 ### Core framework and standards
 
@@ -87,8 +87,8 @@ status.
 
 ### Supporting infrastructure and examples
 
-- [Template](https://github.com/UOR-Foundation/template): starter repository
-  and pinned development tooling.
+- [Template](https://github.com/UOR-Foundation/template): starter repository and
+  pinned development tooling.
 - [Calculator Example](https://github.com/UOR-Foundation/calculator-example):
   application-model example and acceptance work.
 - [Kappa Registry](https://github.com/UOR-Foundation/kappa-registry):
@@ -102,8 +102,8 @@ status.
 
 - [UOR-R4](https://github.com/UOR-Foundation/uor-r4): experimental geometric
   language modeling; pre-alpha research, not a conversational product.
-- [Compression](https://github.com/UOR-Foundation/compression): UORC
-  compression research and implementation work.
+- [Compression](https://github.com/UOR-Foundation/compression): UORC compression
+  research and implementation work.
 - [MNIST](https://github.com/UOR-Foundation/mnist): modeled machine-learning
   example and research work.
 

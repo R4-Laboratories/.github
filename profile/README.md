@@ -28,83 +28,83 @@ capabilities, limitations, and verification evidence.
 ## Contents
 
 - [Repository map](#repository-map)
-- [Applications and experiences](#applications-and-experiences)
-- [Modeling and verification](#modeling-and-verification)
-- [Developer libraries and integration](#developer-libraries-and-integration)
-- [Core framework and standards](#core-framework-and-standards)
-- [Supporting infrastructure and examples](#supporting-infrastructure-and-examples)
-- [Research and experimental projects](#research-and-experimental-projects)
+  - [Applications and experiences](#applications-and-experiences)
+  - [Modeling and verification](#modeling-and-verification)
+  - [Developer libraries and integration](#developer-libraries-and-integration)
+  - [Core framework and standards](#core-framework-and-standards)
+  - [Supporting infrastructure and examples](#supporting-infrastructure-and-examples)
+  - [Research and experimental projects](#research-and-experimental-projects)
 - [Governance and participation](#governance-and-participation)
 
 ## Repository map
 
 Start with applications and work toward the lower-level tools and shared
 definitions that make them possible. The groups describe each repository's
-**primary role** , not maturity, certification, or a strict dependency chain.
+**primary role**, not maturity, certification, or a strict dependency chain.
 Follow each project's README for its actual capabilities and verification
 status.
 
 ### Applications and experiences
 
-- [Prism Foundry](https://github.com/UOR-Foundation/foundry) : browser-facing
+- [Prism Foundry](https://github.com/UOR-Foundation/foundry): browser-facing
   application creation and verification experience; review its documented proof
   scope and deployment boundaries.
-- [UOR Foundry](https://github.com/UOR-Foundation/uor-foundry) : modeled
+- [UOR Foundry](https://github.com/UOR-Foundation/uor-foundry): modeled
   organization-management platform; full application acceptance is not complete.
-- [UORust](https://github.com/UOR-Foundation/UORust) : builds source-linked
+- [UORust](https://github.com/UOR-Foundation/UORust): builds source-linked
   descriptions of Rust projects and records unsupported cases.
-- [UOR Comms](https://github.com/UOR-Foundation/uor-comms) : experimental peer
+- [UOR Comms](https://github.com/UOR-Foundation/uor-comms): experimental peer
   messaging; not a production-ready encrypted messenger.
 
 ### Modeling and verification
 
-- [PrismPM](https://github.com/UOR-Foundation/prismpm) : model-driven builds,
+- [PrismPM](https://github.com/UOR-Foundation/prismpm): model-driven builds,
   application artifacts, and verification evidence.
-- [LexLean](https://github.com/UOR-Foundation/lexlean) : turns controlled
+- [LexLean](https://github.com/UOR-Foundation/lexlean): turns controlled
   technical source into readable documents and Lean-checkable programs.
 
 ### Developer libraries and integration
 
-- [Prism](https://github.com/UOR-Foundation/prism) : Rust toolkit exposing
+- [Prism](https://github.com/UOR-Foundation/prism): Rust toolkit exposing
   supported UOR building blocks through one developer interface.
-- [UOR-ADDR](https://github.com/UOR-Foundation/uor-addr) : content-based
+- [UOR-ADDR](https://github.com/UOR-Foundation/uor-addr): content-based
   identifiers for supported data formats.
-- [UOR-MATMUL](https://github.com/UOR-Foundation/uor-matmul) : matrix
+- [UOR-MATMUL](https://github.com/UOR-Foundation/uor-matmul): matrix
   multiplication library and its exactness/conformance evidence.
 - [MCP](https://github.com/UOR-Foundation/mcp) and
-  [LexLean MCP](https://github.com/UOR-Foundation/lexlean-mcp) : modeled
+  [LexLean MCP](https://github.com/UOR-Foundation/lexlean-mcp): modeled
   protocol core and LexLean tool interface; consult each project's conformance
   status.
 
 ### Core framework and standards
 
-- [UOR Framework](https://github.com/UOR-Foundation/uor-framework) : shared
+- [UOR Framework](https://github.com/UOR-Foundation/uor-framework): shared
   vocabulary, generated interfaces, and framework-level checks.
-- [UOR Conformance](https://github.com/UOR-Foundation/uor-conformance) :
+- [UOR Conformance](https://github.com/UOR-Foundation/uor-conformance):
   standards-program scaffold for conformance profiles and test vectors.
-- [UOR V&V](https://github.com/UOR-Foundation/uor-vv) : standards-program
+- [UOR V&V](https://github.com/UOR-Foundation/uor-vv): standards-program
   scaffold for verification and validation requirements.
 
 ### Supporting infrastructure and examples
 
-- [Template](https://github.com/UOR-Foundation/template) : starter repository
+- [Template](https://github.com/UOR-Foundation/template): starter repository
   and pinned development tooling.
-- [Calculator Example](https://github.com/UOR-Foundation/calculator-example) :
+- [Calculator Example](https://github.com/UOR-Foundation/calculator-example):
   application-model example and acceptance work.
-- [Kappa Registry](https://github.com/UOR-Foundation/kappa-registry) :
+- [Kappa Registry](https://github.com/UOR-Foundation/kappa-registry):
   content-addressed multiprotocol registry implementation.
-- [Kappa Distribution](https://github.com/UOR-Foundation/kappa-distribution) :
+- [Kappa Distribution](https://github.com/UOR-Foundation/kappa-distribution):
   prospective distribution component; its repository is currently a scaffold.
-- [Foundry Web](https://github.com/UOR-Foundation/foundry-web) : portal
+- [Foundry Web](https://github.com/UOR-Foundation/foundry-web): portal
   publication repository, distinct from the UOR Foundry application source.
 
 ### Research and experimental projects
 
-- [UOR-R4](https://github.com/UOR-Foundation/uor-r4) : experimental geometric
+- [UOR-R4](https://github.com/UOR-Foundation/uor-r4): experimental geometric
   language modeling; pre-alpha research, not a conversational product.
-- [Compression](https://github.com/UOR-Foundation/compression) : UORC
+- [Compression](https://github.com/UOR-Foundation/compression): UORC
   compression research and implementation work.
-- [MNIST](https://github.com/UOR-Foundation/mnist) : modeled machine-learning
+- [MNIST](https://github.com/UOR-Foundation/mnist): modeled machine-learning
   example and research work.
 
 [Browse all Foundation repositories](https://github.com/orgs/UOR-Foundation/repositories)

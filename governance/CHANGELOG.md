@@ -1,8 +1,41 @@
 # Governance Framework Changelog
 
-All notable changes to the UOR Foundation Governance Framework are documented
-here. This file is maintained per
-[Section 15.3](GOVERNANCE.md#153-framework-amendment-process).
+All source-verified changes to the UOR Foundation Governance Framework are
+documented here. The active [Framework v2.2](GOVERNANCE.md) remains the policy
+authority; this history is not a substitute for an accepted owner decision.
+
+## [2.2] — 2026-11-15
+
+### Changed
+
+- Approval requirements changed from Tier 1: two reviews; Tiers 2 and 3: one
+  review each; Tier 4: optional review, to **zero mandatory approving reviews at
+  every tier**.
+- A pull request and passing required CI remain the normal merge boundary.
+  Sections 3, 6.2, 7.1, 7.4, and 9 were aligned to that distinction.
+- Emergency hotfixes no longer demand a separate human approval in the
+  Foundation-wide minimum, but must still pass CI.
+
+### Provenance and measurable impact
+
+- The
+  [exact version-change commit](https://github.com/UOR-Foundation/.github/commit/733e954f11d07c4ba984ba107e10ffcf73096034)
+  records the move from v2.1 to v2.2 and attributes the direction to Alex. The
+  commit supports the policy diff; it does not independently prove that every
+  repository's effective GitHub ruleset was updated.
+- **Before:** mandatory approval counts were 2 / 1 / 1 / optional by tier.
+  **After:** zero required approving reviews for every tier, while required CI
+  and pull-request rules remain.
+- **Expected benefit:** fewer approval-only merge delays, without waiving
+  required checks. **Measured cost, time and ROI: NOT_MEASURED.** Verify
+  comparable before/after merge latency and runner usage before assigning
+  financial value. See the [change-impact template](CHANGE_IMPACT_TEMPLATE.md).
+
+### Historical limitation
+
+- v2.1 is directly attested as the predecessor in the v2.2 commit, but its
+  original acceptance date and amendment history have not been independently
+  established in this changelog. Do not infer or invent them.
 
 ## [2.0] — 2026-02
 

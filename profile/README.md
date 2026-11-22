@@ -56,6 +56,13 @@ status.
   descriptions of Rust projects and records unsupported cases.
 - [UOR Comms](https://github.com/UOR-Foundation/uor-comms): experimental peer
   messaging; not a production-ready encrypted messenger.
+- [Holo Search](https://github.com/UOR-Foundation/holo-search): browser-facing
+  discovery and verification of addressable Prism applications.
+- [prism-code](https://github.com/UOR-Foundation/prism-code): experimental
+  dataflow-policy application; its modeled scope exceeds accepted CLI and site
+  artifacts.
+- [Foundation website](https://github.com/UOR-Foundation/website): source for
+  the public Foundation website and its publication workflow.
 
 ### Modeling and verification
 
@@ -70,6 +77,8 @@ status.
   supported UOR building blocks through one developer interface.
 - [UOR-ADDR](https://github.com/UOR-Foundation/uor-addr): content-based
   identifiers for supported data formats.
+- [UOR JCS NFC](https://github.com/UOR-Foundation/uor-jcs-nfc): draft JSON
+  canonicalization and digest profile; registry acceptance is not established.
 - [UOR-MATMUL](https://github.com/UOR-Foundation/uor-matmul): matrix
   multiplication library and its exactness/conformance evidence.
 - [MCP](https://github.com/UOR-Foundation/mcp) and
@@ -84,6 +93,8 @@ status.
   standards-program scaffold for conformance profiles and test vectors.
 - [UOR V&V](https://github.com/UOR-Foundation/uor-vv): standards-program
   scaffold for verification and validation requirements.
+- [UOR NANDA](https://github.com/UOR-Foundation/uor-nanda): proposed Nanda Town
+  interoperability program and verification gates; a standards scaffold.
 
 ### Supporting infrastructure and examples
 
@@ -97,6 +108,9 @@ status.
   prospective distribution component; its repository is currently a scaffold.
 - [Foundry Web](https://github.com/UOR-Foundation/foundry-web): portal
   publication repository, distinct from the UOR Foundry application source.
+- [GrimoireLab Discord](https://github.com/UOR-Foundation/grimoirelab-discord):
+  modeled Discord ingestion contribution intended for upstream CHAOSS tools;
+  verify acceptance with that upstream project.
 
 ### Research and experimental projects
 
@@ -106,6 +120,14 @@ status.
   research and implementation work.
 - [MNIST](https://github.com/UOR-Foundation/mnist): modeled machine-learning
   example and research work.
+- [Nest UOR](https://github.com/UOR-Foundation/nest-uor): ruleset-tagged
+  addressing experiment for the Nanda Town DataFacts layer.
+- [Malachite USDC](https://github.com/UOR-Foundation/malachite-usdc):
+  experimental consensus and content-reference network benchmarks.
+- [F1](https://github.com/UOR-Foundation/f1): mathematical research program; its
+  conjectures must not be presented as proven results.
+- [OOO](https://github.com/UOR-Foundation/ooo): exploratory formal mapping of
+  object-oriented ontology into UOR concepts.
 
 [Browse all Foundation repositories](https://github.com/orgs/UOR-Foundation/repositories)
 for additional tooling, research, and project-specific sources.

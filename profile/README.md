@@ -9,7 +9,8 @@ approval.
 [![Governance](https://img.shields.io/badge/policy-governance-718096)](../governance/GOVERNANCE.md)
 [![Security reporting](https://img.shields.io/badge/security-reporting-718096)](../SECURITY.md)
 
-[Projects](#technical-repositories) · [Policy](#governance-and-participation)
+[Repository map](#repository-map) ·
+[Contributing](#governance-and-participation)
 
 The UOR Foundation stewards the Universal Object Reference (UOR) framework and
 supports related open-source projects.
@@ -27,40 +28,87 @@ capabilities, limitations, and verification evidence.
 
 ## Contents
 
-- [Technical repositories](#technical-repositories)
-  - [Framework and modeling](#framework-and-modeling)
-  - [Start building](#start-building)
-  - [Explore research](#explore-research)
+- [Repository map](#repository-map)
+  - [Applications and experiences](#applications-and-experiences)
+  - [Modeling and verification](#modeling-and-verification)
+  - [Developer libraries and integration](#developer-libraries-and-integration)
+  - [Core framework and standards](#core-framework-and-standards)
+  - [Supporting infrastructure and examples](#supporting-infrastructure-and-examples)
+  - [Research and experimental projects](#research-and-experimental-projects)
 - [Governance and participation](#governance-and-participation)
 
-## Technical repositories
+## Repository map
 
-### Framework and modeling
+Start with applications and work toward the lower-level tools and shared
+definitions that make them possible. The groups describe each repository's
+**primary role**, not maturity, certification, or a strict dependency chain.
+Follow each project's README for its actual capabilities and verification
+status.
 
-- [uor-framework](https://github.com/UOR-Foundation/uor-framework): the shared
-  vocabulary, generated interfaces, and conformance checks.
-- [prism](https://github.com/UOR-Foundation/prism): a Rust toolkit for UOR
-  applications.
-- [lexlean](https://github.com/UOR-Foundation/lexlean): controlled source that
-  produces readable documentation and proof-checkable code.
-- [prismpm](https://github.com/UOR-Foundation/prismpm): model-driven builds and
-  verification artifacts.
+### Applications and experiences
 
-### Start building
-
-- [template](https://github.com/UOR-Foundation/template): a starting repository
-  with an example application and pinned development tools.
-- [UORust](https://github.com/UOR-Foundation/UORust): source-linked models of
-  Rust projects, with unsupported cases made visible.
-- [uor-addr](https://github.com/UOR-Foundation/uor-addr): content-based
-  identifiers for supported data formats.
-
-### Explore research
-
-- [UOR-R4](https://github.com/UOR-Foundation/uor-r4): experimental geometric
-  language modeling. Pre-alpha, not a conversational product.
+- [Prism Foundry](https://github.com/UOR-Foundation/foundry): browser-facing
+  application creation and verification experience; review its documented proof
+  scope and deployment boundaries.
+- [UOR Foundry](https://github.com/UOR-Foundation/uor-foundry): modeled
+  organization-management platform; full application acceptance is not complete.
+- [UORust](https://github.com/UOR-Foundation/UORust): builds source-linked
+  descriptions of Rust projects and records unsupported cases.
 - [UOR Comms](https://github.com/UOR-Foundation/uor-comms): experimental peer
   messaging; not a production-ready encrypted messenger.
+
+### Modeling and verification
+
+- [PrismPM](https://github.com/UOR-Foundation/prismpm): model-driven builds,
+  application artifacts, and verification evidence.
+- [LexLean](https://github.com/UOR-Foundation/lexlean): turns controlled
+  technical source into readable documents and Lean-checkable programs.
+
+### Developer libraries and integration
+
+- [Prism](https://github.com/UOR-Foundation/prism): Rust toolkit exposing
+  supported UOR building blocks through one developer interface.
+- [UOR-ADDR](https://github.com/UOR-Foundation/uor-addr): content-based
+  identifiers for supported data formats.
+- [UOR-MATMUL](https://github.com/UOR-Foundation/uor-matmul): matrix
+  multiplication library and its exactness/conformance evidence.
+- [MCP](https://github.com/UOR-Foundation/mcp) and
+  [LexLean MCP](https://github.com/UOR-Foundation/lexlean-mcp): modeled protocol
+  core and LexLean tool interface; consult each project's conformance status.
+
+### Core framework and standards
+
+- [UOR Framework](https://github.com/UOR-Foundation/uor-framework): shared
+  vocabulary, generated interfaces, and framework-level checks.
+- [UOR Conformance](https://github.com/UOR-Foundation/uor-conformance):
+  standards-program scaffold for conformance profiles and test vectors.
+- [UOR V&V](https://github.com/UOR-Foundation/uor-vv): standards-program
+  scaffold for verification and validation requirements.
+
+### Supporting infrastructure and examples
+
+- [Template](https://github.com/UOR-Foundation/template): starter repository and
+  pinned development tooling.
+- [Calculator Example](https://github.com/UOR-Foundation/calculator-example):
+  application-model example and acceptance work.
+- [Kappa Registry](https://github.com/UOR-Foundation/kappa-registry):
+  content-addressed multiprotocol registry implementation.
+- [Kappa Distribution](https://github.com/UOR-Foundation/kappa-distribution):
+  prospective distribution component; its repository is currently a scaffold.
+- [Foundry Web](https://github.com/UOR-Foundation/foundry-web): portal
+  publication repository, distinct from the UOR Foundry application source.
+
+### Research and experimental projects
+
+- [UOR-R4](https://github.com/UOR-Foundation/uor-r4): experimental geometric
+  language modeling; pre-alpha research, not a conversational product.
+- [Compression](https://github.com/UOR-Foundation/compression): UORC compression
+  research and implementation work.
+- [MNIST](https://github.com/UOR-Foundation/mnist): modeled machine-learning
+  example and research work.
+
+[Browse all Foundation repositories](https://github.com/orgs/UOR-Foundation/repositories)
+for additional tooling, research, and project-specific sources.
 
 ## Governance and participation
 

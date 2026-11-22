@@ -72,6 +72,10 @@ lifecycle review, standards, and contributor support.
 3. Start a contribution or open a project discussion in
    [Discussions](https://github.com/orgs/UOR-Foundation/discussions).
 
+## Organization-wide Governance Reporting
+
+The [governance operating model](governance/OPERATING_MODEL.md) explains the relationship between Foundation policy, repository owner decisions, Qortara, the project template and live GitHub enforcement. The [conformance reporting protocol](governance/CONFORMANCE_REPORTING.md) distinguishes documented controls from verified deployment, and the [change-impact template](governance/CHANGE_IMPACT_TEMPLATE.md) records before/after and measurable benefits. These references do not amend the active governance framework.
+
 ## Need to Go To
 
 | Need                                  | Go To                                                            |

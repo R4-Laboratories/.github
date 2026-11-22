@@ -35,6 +35,12 @@ fail execution; a merged doc may not have been accepted as authority. Show
 evidence for each claimed stage. An old green CI run or a completed pull request
 is not proof of actual operational benefit.
 
+## Published evidence snapshots
+
+The [snapshot index](reports/README.md) links dated, source-bound observations,
+starting with the [2026-11-22 root-document inventory](reports/2026-11-22-root-document-inventory.json).
+The inventory is not a certification of effective controls or Qortara adoption.
+
 ## Snapshot: initial discovery (2026-11-22)
 
 GitHub repository discovery returned **42 repository records: 39 non-archived

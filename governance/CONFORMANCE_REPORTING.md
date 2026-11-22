@@ -38,7 +38,8 @@ is not proof of actual operational benefit.
 ## Published evidence snapshots
 
 The [snapshot index](reports/README.md) links dated, source-bound observations,
-starting with the [2026-11-22 root-document inventory](reports/2026-11-22-root-document-inventory.json).
+starting with the
+[2026-11-22 root-document inventory](reports/2026-11-22-root-document-inventory.json).
 The inventory is not a certification of effective controls or Qortara adoption.
 
 ## Snapshot: initial discovery (2026-11-22)

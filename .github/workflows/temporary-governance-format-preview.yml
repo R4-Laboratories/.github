@@ -1,0 +1,26 @@
+# Temporary, read-only pinned formatter preview for PR #21; delete before merge.
+name: Temporary governance markdown formatting preview
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  format-preview:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+      - run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npx prettier --write governance/CONFORMANCE_REPORTING.md governance/reports/README.md
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          for path in ['governance/CONFORMANCE_REPORTING.md', 'governance/reports/README.md']:
+              print('P21_FORMATTED_FILE=' + json.dumps({'path': path, 'content': Path(path).read_text(encoding='utf-8')}, ensure_ascii=True))
+          PY

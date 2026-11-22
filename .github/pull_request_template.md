@@ -6,7 +6,7 @@ Closes #
 
 ## Governance / CI / Repository-Policy Changes (if applicable)
 
-When this PR changes governance, required checks, branch rules, or template enforcement, link a [before/after change-impact record](../governance/CHANGE_IMPACT_TEMPLATE.md): prior failure mode, intended improvement, exact-head and merged evidence, distinct assurance retained, and measured value or `NOT_MEASURED`. A passing PR alone is not deployment verification. For non-governance changes, this section is not required.
+When this PR changes governance, required checks, branch rules, or template enforcement, link a [before/after change-impact record](https://github.com/UOR-Foundation/.github/blob/main/governance/CHANGE_IMPACT_TEMPLATE.md): prior failure mode, intended improvement, exact-head and merged evidence, distinct assurance retained, and measured value or `NOT_MEASURED`. A passing PR alone is not deployment verification. For non-governance changes, this section is not required.
 
 ## Review Checklist
 

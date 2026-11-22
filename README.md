@@ -21,9 +21,8 @@ software projects share the UOR model, who maintains them, and what evidence
 supports their claims. This repository publishes the governance, contribution,
 and lifecycle rules that keep those decisions visible.
 
-**Start here:** choose a
-[technical project](profile/README.md#repository-map) for code, or read
-[How to Participate](#how-to-participate) to contribute.
+**Start here:** choose a [technical project](profile/README.md#repository-map)
+for code, or read [How to Participate](#how-to-participate) to contribute.
 
 ## Contents
 

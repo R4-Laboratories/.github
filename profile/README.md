@@ -62,8 +62,6 @@ status.
   application artifacts, and verification evidence.
 - [LexLean](https://github.com/UOR-Foundation/lexlean): turns controlled
   technical source into readable documents and Lean-checkable programs.
-- [UOR V&V](https://github.com/UOR-Foundation/uor-vv): verification and
-  validation tooling for UOR projects.
 
 ### Developer libraries and integration
 
@@ -74,17 +72,18 @@ status.
 - [UOR-MATMUL](https://github.com/UOR-Foundation/uor-matmul): matrix
   multiplication library and its exactness/conformance evidence.
 - [MCP](https://github.com/UOR-Foundation/mcp) and
-  [LexLean MCP](https://github.com/UOR-Foundation/lexlean-mcp): tool and
-  protocol integration surfaces.
+  [LexLean MCP](https://github.com/UOR-Foundation/lexlean-mcp): modeled
+  protocol core and LexLean tool interface; consult each project's conformance
+  status.
 
 ### Core framework and standards
 
 - [UOR Framework](https://github.com/UOR-Foundation/uor-framework): shared
   vocabulary, generated interfaces, and framework-level checks.
-- [Standards](https://github.com/UOR-Foundation/standards): standards work
-  maintained by the Foundation.
 - [UOR Conformance](https://github.com/UOR-Foundation/uor-conformance):
   standards-program scaffold for conformance profiles and test vectors.
+- [UOR V&V](https://github.com/UOR-Foundation/uor-vv): standards-program
+  scaffold for verification and validation requirements.
 
 ### Supporting infrastructure and examples
 
@@ -92,9 +91,10 @@ status.
   and pinned development tooling.
 - [Calculator Example](https://github.com/UOR-Foundation/calculator-example):
   application-model example and acceptance work.
-- [Kappa Registry](https://github.com/UOR-Foundation/kappa-registry) and
-  [Kappa Distribution](https://github.com/UOR-Foundation/kappa-distribution):
-  content registry and distribution projects.
+- [Kappa Registry](https://github.com/UOR-Foundation/kappa-registry):
+  content-addressed multiprotocol registry implementation.
+- [Kappa Distribution](https://github.com/UOR-Foundation/kappa-distribution):
+  prospective distribution component; its repository is currently a scaffold.
 - [Foundry Web](https://github.com/UOR-Foundation/foundry-web): portal
   publication repository, distinct from the UOR Foundry application source.
 

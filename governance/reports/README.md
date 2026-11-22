@@ -4,6 +4,23 @@ The
 [2026-11-22 root-document inventory](2026-11-22-root-document-inventory.json) is
 the first Foundation-wide, read-only repository observation.
 
+The
+[2026-11-22 tier and file control snapshot](2026-11-22-tier-and-file-controls.json)
+extends the first inventory with live GitHub topic search, more root document
+paths, recognized license variants, and code-owner coverage. All 42 accessible
+repositories are represented without disclosing private names.
+
+The expanded scan found **11 repositories without required tier and status
+topics**, and **five currently Tier 1/2 repositories without a CODEOWNERS file**
+in any of GitHub's supported locations. Nine public repositories with no root
+LICENSE have existing MIT and Apache license texts, so they must not be marked
+unlicensed or automatically relicensed.
+
+GitHub can inherit default community health files from the Foundation's public
+`.github` repository, whereas license files cannot be inherited. The snapshot
+reports direct file presence separately from effective inherited policy,
+qualified Qortara runtime checks, and GitHub branch-protection evidence.
+
 It covers 39 non-archived repositories visible to the connected account: 35
 public repositories, reported individually, and four private repositories,
 reported only as an aggregate. Three archived public repositories are identified

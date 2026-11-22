@@ -1,0 +1,604 @@
+{
+  "schema": "uor.foundation.governance-root-observation/v1",
+  "observationDate": "2026-11-22",
+  "status": "INITIAL_DOCUMENT_PRESENCE_AUDIT_ONLY",
+  "authorityNotice": "This data is a read-only observation, not accepted governance, an authenticated Qortara decision, a host gate, or proof of GitHub ruleset enforcement.",
+  "sourceOfRequirements": "https://github.com/UOR-Foundation/.github/blob/main/governance/GOVERNANCE.md",
+  "reportingProtocol": "https://github.com/UOR-Foundation/.github/blob/main/governance/CONFORMANCE_REPORTING.md",
+  "collectionMethod": "Connected GitHub organization repository search; direct GET of root GOVERNANCE.md and SECURITY.md on each accessible non-archived repository main branch; successful read records Git blob SHA, NOT_FOUND records absence at observed ref. No authenticated platform ruleset, owner-identity, native Qortara runtime or provenance check performed.",
+  "coverage": {
+    "visibleTotal": 42,
+    "visibleNonArchived": 39,
+    "visibleArchived": 3,
+    "nonArchivedPublic": 35,
+    "nonArchivedPrivate": 4,
+    "archivedPublic": 3,
+    "archivedDocumentChecks": "not_performed",
+    "activePublicRootGovernancePresent": 3,
+    "activePublicRootGovernanceEmpty": 1,
+    "activePublicRootGovernanceAbsent": 32,
+    "activePublicRootSecurityPresent": 10,
+    "activePublicRootSecurityAbsent": 25,
+    "activePrivateRootGovernancePresent": 0,
+    "activePrivateRootSecurityPresent": 0,
+    "privateRepositoryNamesPublished": false,
+    "classificationAndTierVerification": "not_performed",
+    "effectiveRulesetVerification": "not_performed",
+    "qortaraNativeRepositoryChecks": "not_performed",
+    "completeFoundationConformance": "NOT_ESTABLISHED"
+  },
+  "notes": [
+    "All four observed non-archived private repositories are included only in aggregate. Never publish their names, source files, or sensitive controls in this public register.",
+    "Missing root GOVERNANCE.md alone does not violate Foundation v2.2, which publishes governance in the organization .github/governance directory. It does prevent passing Qortara's stricter mandatory root-document baseline if that baseline is applicable.",
+    "Qortara onboarding is confirmed in template and UORust from managed AGENTS/CLAUDE instructions and canonical genesis paths. The presence of those paths does not authenticate owner acceptance or execution.",
+    "The template root governance and security files contain unresolved NOT_ESTABLISHED decisions; treat onboarding as pending despite file presence.",
+    "The repository named Governance has an empty root governance file, but is not the authoritative UOR Foundation org governance source.",
+    "A live GitHub ruleset/branch protection inventory was unavailable through the connected GitHub tool surface; prior known merge blocks in compression and foundry-web are issue references, not a freshly verified effective ruleset.",
+    "Other required Foundation files (license, CODEOWNERS, CI, CONTRIBUTING), archive policies, review controls, and Qortara adoption for other repositories remain unaudited in this snapshot."
+  ],
+  "publicNonArchived": [
+    {
+      "repository": "UOR-Foundation/uor-framework",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/prism",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/uor-r4",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "present",
+        "blobSha": "ffc9298e07cff94697b22ee1c441b49bc55c1297"
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/f1",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/uor-addr",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/kappa-registry",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/lexlean",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/template",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "present_owner_decisions_not_established",
+        "blobSha": "37e50dde8fb5bc806b9c21e7569bd775b8cbc7b6"
+      },
+      "rootSecurityFile": {
+        "state": "present_owner_decisions_not_established",
+        "blobSha": "e3ea34fe8de9c0c47751ff74af6b35b93fb47b16"
+      },
+      "observedRootOnly": true,
+      "extraEvidence": "Qortara managed AGENTS/CLAUDE sections, canonical genesis and architecture entrypoint observed; owner answers and external instruction-lock acceptance remain open"
+    },
+    {
+      "repository": "UOR-Foundation/prismpm",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "present",
+        "blobSha": "f6075e18d00a4dcb69bfa19c3546aa2a5ba3f15e"
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/website",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/compression",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/uor-matmul",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/kappa-distribution",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/UORust",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "present",
+        "blobSha": "2c029e0d11106317b821037a300f2728ff00dd69"
+      },
+      "rootSecurityFile": {
+        "state": "present",
+        "blobSha": "75b25d7b1686ce7155e4942ba763abb5c53ff230"
+      },
+      "observedRootOnly": true,
+      "extraEvidence": "Qortara managed AGENTS/CLAUDE sections, canonical genesis and architecture entrypoint observed; owner approval required by root governance"
+    },
+    {
+      "repository": "UOR-Foundation/foundry",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/community",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/mnist",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/calculator-example",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "present",
+        "blobSha": "9b00eecfd528a39aa784b26891a8b23fdd88d82d"
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/nest-uor",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/mcp",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/uor-foundry",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/malachite-usdc",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/Governance",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "empty",
+        "blobSha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+      },
+      "rootSecurityFile": {
+        "state": "present",
+        "blobSha": "66534c7d88d41ecea9135923f144d66290e3ba13"
+      },
+      "observedRootOnly": true,
+      "extraEvidence": "Root GOVERNANCE.md exists but contains zero bytes; this is Phase Mirror project governance, not UOR Foundation org-level policy"
+    },
+    {
+      "repository": "UOR-Foundation/grimoirelab-discord",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/PrismZED",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/talos",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "present",
+        "blobSha": "6a42a321e2c18676a0d6f47ff8aa3752d50aa953"
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/holo-search",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/foundry-web",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/prism-code",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/The-Foundry",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "present",
+        "blobSha": "94e02dd3fe193b2259faa6e5bd0cf02dcef908e1"
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/ooo",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/lexlean-mcp",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "present",
+        "blobSha": "6f0e925e482039e0f9087b1d73d2a5346d3d4104"
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/.github",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "present",
+        "blobSha": "0a46cf5ff1417bd5a30df3a7d2d1f64725754d7c"
+      },
+      "observedRootOnly": true,
+      "extraEvidence": "Organization policy exists at governance/GOVERNANCE.md v2.2; no root-level GOVERNANCE.md"
+    },
+    {
+      "repository": "UOR-Foundation/uor-jcs-nfc",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    },
+    {
+      "repository": "UOR-Foundation/uor-comms",
+      "visibility": "public",
+      "defaultBranch": "main",
+      "rootGovernanceFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "rootSecurityFile": {
+        "state": "not_found",
+        "blobSha": null
+      },
+      "observedRootOnly": true,
+      "extraEvidence": null
+    }
+  ],
+  "privateNonArchivedAggregate": {
+    "repositories": 4,
+    "rootGovernancePresent": 0,
+    "rootSecurityPresent": 0,
+    "namesRedacted": true,
+    "otherControls": "not_evaluated"
+  },
+  "archivedPublic": [
+    {
+      "repository": "UOR-Foundation/research",
+      "archived": true,
+      "documentPresence": "not_evaluated"
+    },
+    {
+      "repository": "UOR-Foundation/atlas-12288",
+      "archived": true,
+      "documentPresence": "not_evaluated"
+    },
+    {
+      "repository": "UOR-Foundation/5-levels-of-uor",
+      "archived": true,
+      "documentPresence": "not_evaluated"
+    }
+  ],
+  "knownRemediationReferences": [
+    "https://github.com/UOR-Foundation/.github/issues/19",
+    "https://github.com/UOR-Foundation/compression/issues/170",
+    "https://github.com/UOR-Foundation/foundry-web/issues/49",
+    "https://github.com/UOR-Foundation/template/blob/main/docs/qortara/governance-actions/external-instruction-lock-8931c560d6673f1b327e.json"
+  ],
+  "roi": {
+    "status": "NOT_MEASURED",
+    "baselineCIUsage": null,
+    "afterCIUsage": null,
+    "measuredTimeSaved": null,
+    "measuredSpendSaved": null,
+    "confidence": "No comparable baseline/after window was collected; do not invent ROI."
+  }
+}

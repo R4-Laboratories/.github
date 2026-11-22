@@ -124,8 +124,8 @@ status.
   addressing experiment for the Nanda Town DataFacts layer.
 - [Malachite USDC](https://github.com/UOR-Foundation/malachite-usdc):
   experimental consensus and content-reference network benchmarks.
-- [F1](https://github.com/UOR-Foundation/f1): mathematical research program;
-  its conjectures must not be presented as proven results.
+- [F1](https://github.com/UOR-Foundation/f1): mathematical research program; its
+  conjectures must not be presented as proven results.
 - [OOO](https://github.com/UOR-Foundation/ooo): exploratory formal mapping of
   object-oriented ontology into UOR concepts.
 

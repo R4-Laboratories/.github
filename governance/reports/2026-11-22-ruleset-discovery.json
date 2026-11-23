@@ -32,7 +32,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "3dc2e48ee8a1b662d1e1df7231747f7d3bb7d817",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/prism",
@@ -62,7 +69,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "95a2193b9a705796a1452962153b7711844b7ee7",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/uor-r4",
@@ -129,7 +143,14 @@
             "reviewPolicies": []
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "517379e477fe9e4a1d27cf42191936c407b408ec",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/f1",
@@ -152,7 +173,14 @@
             "reviewPolicies": []
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "9685db9af60ad64aa063b8fc107428594ce87cac",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/uor-addr",
@@ -219,7 +247,14 @@
             "reviewPolicies": []
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "c33053bf6a917b90f16bd55ea9687bf7b2cf5e33",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/kappa-registry",
@@ -249,7 +284,16 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "33419001ec5172ad41c8dc2f1837f5cba1ead77e",
+        "protected": true,
+        "classicProtectionEnabled": true,
+        "classicRequiredContexts": [
+          "Check, Lint, Test"
+        ]
+      }
     },
     {
       "repository": "UOR-Foundation/lexlean",
@@ -310,7 +354,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "f30b6b84d739373e27e8e429f73c09ae4146e640",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/template",
@@ -351,7 +402,16 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "863a122547d8a93df529f602a6c742b72ca8d78f",
+        "protected": true,
+        "classicProtectionEnabled": true,
+        "classicRequiredContexts": [
+          "acceptance / ubuntu-24.04"
+        ]
+      }
     },
     {
       "repository": "UOR-Foundation/prismpm",

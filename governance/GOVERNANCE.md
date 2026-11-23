@@ -109,8 +109,8 @@ Tier 0 is a common governance floor, not a repository class.
 - Require owner acceptance and live ruleset readback.
 - Confirm negative controls before claiming enforcement.
 
-See the [proposed Tier 0 ruleset](rulesets/README.md).
-The candidate remains disabled until separately authorized.
+- Candidate: [Tier 0 ruleset](rulesets/README.md).
+- The candidate remains disabled until separately authorized.
 
 ## 6. Repository Standards
 

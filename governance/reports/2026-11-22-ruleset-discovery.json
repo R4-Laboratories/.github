@@ -479,8 +479,9 @@
   "privateNonArchivedAggregate": {
     "repositories": 4,
     "namesWithheld": true,
-    "rulesetQueriesCompleted": 0,
+    "rulesetQueriesCompleted": 4,
     "rulesetCount": 0,
+    "activeRulesetCount": 0,
     "errors": 0
   },
   "archivedPublicNotExamined": 3,

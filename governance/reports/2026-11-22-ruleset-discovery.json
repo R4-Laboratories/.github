@@ -1212,12 +1212,26 @@
     {
       "repository": "UOR-Foundation/PrismZED",
       "outcome": "read",
-      "rulesets": []
+      "rulesets": [],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "a4b39c38e0056a5631a6f49f7fb13d4d1c4b6a9c",
+        "protected": false,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/talos",
       "outcome": "read",
-      "rulesets": []
+      "rulesets": [],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "bd58675696f26016289fccf54147884d876440e4",
+        "protected": false,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/holo-search",
@@ -1247,7 +1261,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "18e876ea6ca7f15a76c83a28319d833c82740ea6",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/foundry-web",
@@ -1325,7 +1346,14 @@
             "reviewPolicies": []
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "8ddccfeda8a3ec6e1ec3ee576c8ee61acace0b35",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/prism-code",
@@ -1366,12 +1394,26 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "de841f388404ed7ecea5102df743ba183666afa4",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/The-Foundry",
       "outcome": "read",
-      "rulesets": []
+      "rulesets": [],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "11964ff51a8e003dfc900903d31b0e38385216ae",
+        "protected": false,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/ooo",
@@ -1394,7 +1436,14 @@
             "reviewPolicies": []
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "e374815d19e0ebf14b066b231872df1ccf88b320",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/lexlean-mcp",
@@ -1443,7 +1492,22 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "7e7fed410b140ccf4c7409a41aed79ba489bb80d",
+        "protected": true,
+        "classicProtectionEnabled": true,
+        "classicRequiredContexts": [
+          "acceptance / ubuntu-24.04",
+          "pull request title and commit subjects",
+          "lexlean / verify",
+          "gateway / prismpm build",
+          "gateway / prismpm build and verify",
+          "gateway / verify fixtures",
+          "gateway / images"
+        ]
+      }
     },
     {
       "repository": "UOR-Foundation/.github",

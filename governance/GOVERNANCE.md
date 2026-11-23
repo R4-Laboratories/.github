@@ -94,6 +94,24 @@ It applies to:
 | Tier 3 | Docs, websites, and presentation repos | Basic review and CI            |
 | Tier 4 | Early experiments                      | Clear status and basic hygiene |
 
+### 5.1 Tier 0 Foundation safety baseline
+
+Tier 0 is a common governance floor, not a repository class.
+
+- Protect every repository's default branch against deletion.
+- Prevent non-fast-forward updates and force pushes.
+- Prefer organization-level rulesets where the plan permits them.
+- Verify equivalent repository-level controls otherwise.
+- Preserve the separate Tier 1-3 PR and CI requirements.
+- Preserve the existing Tier 4 PR recommendation.
+- Do not mandate shared CI job names or universal bootstrap.
+- Preserve archived repository history without new writes.
+- Require owner acceptance and live ruleset readback.
+- Confirm negative controls before claiming enforcement.
+
+See the [proposed Tier 0 ruleset](rulesets/README.md).
+The candidate remains disabled until separately authorized.
+
 ## 6. Repository Standards
 
 ### 6.1 Required Files

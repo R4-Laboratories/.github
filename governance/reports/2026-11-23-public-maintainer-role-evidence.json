@@ -1,0 +1,515 @@
+{
+  "schema": "uor.foundation.public-github-role-evidence/v1",
+  "observedDate": "2026-11-23",
+  "status": "OBSERVED_PUBLIC_ROLE_EVIDENCE_NOT_OWNER_OR_MAINTAINER_APPOINTMENT",
+  "scope": {
+    "totalVisible": 42,
+    "publicRepositories": 38,
+    "activePublicRepositories": 35,
+    "archivedPublicRepositories": 3,
+    "privateRepositoriesAggregateOnly": 4
+  },
+  "privacyBoundary": "Private repository names, accesses, author activity, and settings are intentionally excluded from the public register.",
+  "method": [
+    "Derived from GitHub repository visibility metadata and observed PR/permission evidence on 2026-11-23.",
+    "Public-only filter enforced on every repository record; private repositories reported only as an aggregate.",
+    "PR authorship scan is bounded and excludes unobserved direct commits.",
+    "CODEOWNERS indicates declared ownership, not guaranteed effective review enforcement."
+  ],
+  "organizationOwnerMembership": "NOT_VERIFIED",
+  "verifiedAdminPermissionOnPublicRepositories": [
+    "afflom",
+    "Knapp-Kevin",
+    "humuhumu33",
+    "Casey-allard",
+    "usrbinkat"
+  ],
+  "adminPermissionMeaning": "Repository admin capability is not proof of GitHub organization Owner membership or accepted maintainer delegation.",
+  "discordIdentityMappings": "NOT_VERIFIED",
+  "publicRepositories": [
+    {
+      "repository": "UOR-Foundation/ooo",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/5-levels-of-uor",
+      "lifecycle": "archived",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/.github",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin",
+        "afflom"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/atlas-12288",
+      "lifecycle": "archived",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/research",
+      "lifecycle": "archived",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [],
+      "observedSubmittedOnlyPrAuthors": [
+        "sylvaincormier"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/prism",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin",
+        "humuhumu33"
+      ],
+      "observedSubmittedOnlyPrAuthors": [
+        "auser"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/uor-framework",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin"
+      ],
+      "observedSubmittedOnlyPrAuthors": [
+        "afflom",
+        "auser",
+        "markrnd87-cmd"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/website",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin",
+        "humuhumu33",
+        "afflom"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/uor-addr",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "maurathat",
+        "afflom",
+        "Knapp-Kevin",
+        "sharmis-tp",
+        "humuhumu33"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/f1",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin"
+      ],
+      "observedSubmittedOnlyPrAuthors": [
+        "Casey-allard",
+        "markrnd87-cmd"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/uor-r4",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Casey-allard",
+        "Knapp-Kevin",
+        "Cyborg-Hawk-AI"
+      ],
+      "observedSubmittedOnlyPrAuthors": [
+        "Rajaykumar12",
+        "sharmis-tp"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/kappa-distribution",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin"
+      ],
+      "observedSubmittedOnlyPrAuthors": [
+        "usrbinkat"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/kappa-registry",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin",
+        "humuhumu33",
+        "auser",
+        "usrbinkat"
+      ],
+      "observedSubmittedOnlyPrAuthors": [
+        "sharmis-tp",
+        "Founder-NeutronTech"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/template",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin",
+        "humuhumu33",
+        "afflom",
+        "maurathat"
+      ],
+      "observedSubmittedOnlyPrAuthors": [
+        "auser"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/uor-matmul",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin",
+        "auser"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/malachite-usdc",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/nest-uor",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/lexlean",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin",
+        "humuhumu33",
+        "afflom"
+      ],
+      "observedSubmittedOnlyPrAuthors": [
+        "maurathat"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/prismpm",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "humuhumu33",
+        "afflom",
+        "Knapp-Kevin",
+        "sharmis-tp"
+      ],
+      "observedSubmittedOnlyPrAuthors": [
+        "maurathat",
+        "Andrewkadz",
+        "mitchuski",
+        "PhaseMirror"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/calculator-example",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [],
+      "observedSubmittedOnlyPrAuthors": [
+        "Knapp-Kevin",
+        "afflom",
+        "humuhumu33"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/uor-foundry",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/uor-jcs-nfc",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/Governance",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/foundry-web",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin",
+        "afflom"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/The-Foundry",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin",
+        "PhaseMirror"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/compression",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin",
+        "afflom",
+        "maurathat"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/mnist",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [],
+      "observedSubmittedOnlyPrAuthors": [
+        "Knapp-Kevin",
+        "afflom"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/prism-code",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin",
+        "humuhumu33"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/mcp",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin",
+        "humuhumu33"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/lexlean-mcp",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin",
+        "humuhumu33"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/PrismZED",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/talos",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/foundry",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin",
+        "humuhumu33"
+      ],
+      "observedSubmittedOnlyPrAuthors": [
+        "Casey-allard",
+        "JH9384"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/holo-search",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/UORust",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin",
+        "afflom"
+      ],
+      "observedSubmittedOnlyPrAuthors": [
+        "humuhumu33"
+      ],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/community",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "afflom",
+        "Knapp-Kevin"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/grimoirelab-discord",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [],
+      "observedMergedPrAuthors": [
+        "Knapp-Kevin",
+        "afflom"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    },
+    {
+      "repository": "UOR-Foundation/uor-comms",
+      "lifecycle": "active",
+      "declaredCodeownersInDotGithubPath": [
+        "@afflom"
+      ],
+      "observedMergedPrAuthors": [
+        "humuhumu33",
+        "Knapp-Kevin"
+      ],
+      "observedSubmittedOnlyPrAuthors": [],
+      "maintainerAppointment": "NOT_VERIFIED"
+    }
+  ]
+}

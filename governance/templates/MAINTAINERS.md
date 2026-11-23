@@ -23,6 +23,7 @@
 - Owner-accepted appointment evidence: `NOT_ESTABLISHED`
 
 Repeat the entries for each accepted Maintainer appointment.
+
 Do not infer appointments from GitHub admin access or CODEOWNERS.
 
 ## Contributors
@@ -32,6 +33,7 @@ Do not infer appointments from GitHub admin access or CODEOWNERS.
 - Merge or other acceptance evidence: `NOT_ESTABLISHED`
 
 Repeat the entries for each accepted contribution.
+
 An unmerged PR author is a Participant until acceptance.
 
 ## Discord matching

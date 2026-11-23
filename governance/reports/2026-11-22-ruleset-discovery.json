@@ -3,7 +3,133 @@
   "date": "2026-11-22",
   "status": "IN_PROGRESS",
   "method": "Read-only GET /repos/{owner}/{repo}/rulesets through connected GitHub app, public repositories individually; branch-protection endpoint for compression returned 403; all effective controls/merges/host gates are NOT verified from list alone.",
-  "publicNonArchived": [],
+  "publicNonArchived": [
+    {
+      "repository": "UOR-Foundation/uor-framework",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250436,
+          "name": "governance-6.2-t1",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/prism",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250425,
+          "name": "governance-6.2-t1",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/uor-r4",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250443,
+          "name": "governance-6.2-t4",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        },
+        {
+          "id": 19597522,
+          "name": "main: required checks + merge queue",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/f1",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250399,
+          "name": "governance-6.2-t4",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/uor-addr",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250434,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        },
+        {
+          "id": 16612841,
+          "name": "main",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/kappa-registry",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250409,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/lexlean",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250410,
+          "name": "governance-6.2-t1",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        },
+        {
+          "id": 24654881,
+          "name": "main",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/template",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250433,
+          "name": "governance-6.2-t1",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    }
+  ],
   "privateNonArchivedAggregate": {
     "repositories": 4,
     "namesWithheld": true,

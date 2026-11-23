@@ -13,7 +13,24 @@
           "name": "governance-6.2-t1",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },
@@ -26,7 +43,24 @@
           "name": "governance-6.2-t1",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },
@@ -39,14 +73,61 @@
           "name": "governance-6.2-t4",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": []
+          }
         },
         {
           "id": 19597522,
           "name": "main: required checks + merge queue",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "refs/heads/main"
+            ],
+            "ruleTypes": [
+              "required_status_checks",
+              "merge_queue"
+            ],
+            "statusGates": [
+              {
+                "strict": true,
+                "contexts": [
+                  {
+                    "context": "fmt / clippy / tests / no_std / κ",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "cargo audit",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "fuzz smoke (nightly libfuzzer)",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "wasm-pack build (dashboard facade, deploy.yml parity)",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "Gate C trend alarm",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": []
+          }
         }
       ]
     },
@@ -59,7 +140,17 @@
           "name": "governance-6.2-t4",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": []
+          }
         }
       ]
     },
@@ -72,14 +163,61 @@
           "name": "governance-6.2-t2",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "TC-05 replay round-trip",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "cargo fmt",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "runnable use-case examples",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         },
         {
           "id": 16612841,
           "name": "main",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "deletion",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": []
+          }
         }
       ]
     },
@@ -92,7 +230,24 @@
           "name": "governance-6.2-t2",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },

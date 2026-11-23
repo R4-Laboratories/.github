@@ -1,0 +1,181 @@
+{
+  "schema": "uor.foundation.codeowners-readback/v1",
+  "observedDate": "2026-11-23",
+  "status": "LIVE_DEFAULT_BRANCH_PATH_READBACK_NOT_OWNER_ROUTING_ATTESTATION",
+  "sourceInventory": "governance/reports/2026-11-22-tier-and-file-controls.json",
+  "method": "GitHub content API reads of .github/CODEOWNERS on main for all 18 previously tier-tagged public active Tier 1/2 repositories; 404 confirmation at CODEOWNERS and docs/CODEOWNERS for each missing repository.",
+  "cohort": {
+    "visibility": "public",
+    "archived": false,
+    "tierTopics": [
+      "tier-1-core",
+      "tier-2-impl"
+    ],
+    "size": 18,
+    "previousObservedPresent": 13,
+    "currentObservedPresent": 14,
+    "currentObservedAbsent": 4,
+    "improvementRepositories": 1,
+    "percentagePointGainRounded": 5.6
+  },
+  "acceptedChange": {
+    "repository": "UOR-Foundation/prismpm",
+    "pullRequest": "https://github.com/UOR-Foundation/prismpm/pull/846",
+    "mergeCommit": "3ceb6336c2aba5fec22a7e65a394d2c478b3ba09",
+    "fileContent": "* @afflom",
+    "checks": "4 of 4 workflow families completed successfully on exact PR head"
+  },
+  "present": [
+    {
+      "repository": "UOR-Foundation/community",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/compression",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "fb0e48225ac37829e06e1bb86505cacb5f41d8c7"
+    },
+    {
+      "repository": "UOR-Foundation/foundry",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/holo-search",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/kappa-registry",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/lexlean-mcp",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/mcp",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/nest-uor",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/prism",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/prism-code",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/prismpm",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/uor-foundry",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/uor-framework",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    },
+    {
+      "repository": "UOR-Foundation/uor-jcs-nfc",
+      "codeownersPath": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7"
+    }
+  ],
+  "absent": [
+    {
+      "repository": "UOR-Foundation/uor-addr",
+      "testedPaths": [
+        ".github/CODEOWNERS",
+        "CODEOWNERS",
+        "docs/CODEOWNERS"
+      ],
+      "results": [
+        "404 Not Found",
+        "404 Not Found",
+        "404 Not Found"
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/lexlean",
+      "testedPaths": [
+        ".github/CODEOWNERS",
+        "CODEOWNERS",
+        "docs/CODEOWNERS"
+      ],
+      "results": [
+        "404 Not Found",
+        "404 Not Found",
+        "404 Not Found"
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/template",
+      "testedPaths": [
+        ".github/CODEOWNERS",
+        "CODEOWNERS",
+        "docs/CODEOWNERS"
+      ],
+      "results": [
+        "404 Not Found",
+        "404 Not Found",
+        "404 Not Found"
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/uor-matmul",
+      "testedPaths": [
+        ".github/CODEOWNERS",
+        "CODEOWNERS",
+        "docs/CODEOWNERS"
+      ],
+      "results": [
+        "404 Not Found",
+        "404 Not Found",
+        "404 Not Found"
+      ]
+    }
+  ],
+  "remainingBlockers": {
+    "UOR-Foundation/uor-addr": "Security advisories RUSTSEC-2026-0382 and RUSTSEC-2026-0381, issue #32; CODEOWNERS PR #24 blocked by cargo deny",
+    "UOR-Foundation/lexlean": "PR #531 has failed acceptance and includes a distinct unresolved licensing declaration",
+    "UOR-Foundation/template": "Owner-accepted Prism template model and independent policy locks required; no candidate PR currently verified",
+    "UOR-Foundation/uor-matmul": "Yanked private-gemm-x86 0.1.20, issue #43; CODEOWNERS PR #40 blocked by cargo deny"
+  },
+  "limitations": [
+    "Scope is the named 18-repository topic cohort from the prior report, not a fresh classification of all Foundation repositories.",
+    "Reads of main were sequential/non-atomic; positive content blobs are exact, but negative reads were not bound to a single repository commit SHA.",
+    "Presence and content of a CODEOWNERS file does not demonstrate effective GitHub code-owner routing or mandatory approvals; the accepted Foundation baseline has zero required approving reviews.",
+    "No Qortara native governance attestation, live GitHub branch-protection change, cross-repository exact-revision proof, or CI runner cost study was performed."
+  ],
+  "beforeAfter": {
+    "before": "13/18 CODEOWNERS at named Tier 1/2 paths in 2026-11-22 snapshot",
+    "change": "PrismPM #846 merged and file read back on main",
+    "after": "14/18 CODEOWNERS observed on live main in 2026-11-23 scan",
+    "quantifiedCoverageIncreasePercentagePoints": 5.6,
+    "runnerMinutes": "NOT_MEASURED",
+    "mergeLatency": "NOT_MEASURED",
+    "financialROI": "NOT_MEASURED"
+  },
+  "tracking": [
+    "https://github.com/UOR-Foundation/.github/issues/19",
+    "https://github.com/UOR-Foundation/.github/issues/26",
+    "https://github.com/UOR-Foundation/.github/issues/25",
+    "https://github.com/UOR-Foundation/.github/issues/28"
+  ]
+}

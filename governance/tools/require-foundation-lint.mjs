@@ -106,7 +106,7 @@ function main(args) {
     verifyCheckEvidence(gh(['repos/UOR-Foundation/.github/commits/' +
       proof.sha + '/check-runs?per_page=100']), proof.sha);
   if (plan.alreadyConfigured) {
-    process.stdout.write('Already configured; required GitHub Actions lint is present. No write.\\n');
+    process.stdout.write('Already configured; required GitHub Actions lint is present. No write.\n');
     return;
   }
   process.stdout.write(JSON.stringify({
@@ -115,7 +115,7 @@ function main(args) {
     existingRulesRetained: original.rules.map(r => r.type),
     bypassActorsRetained: original.bypass_actors.map(a => a.actor_type),
     note: 'Plan only. Owner must apply using an authorized GitHub settings operation, inspect readback and prove negative merge behavior.',
-  }, null, 2) + '\\n');
+  }, null, 2) + '\n');
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

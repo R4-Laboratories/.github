@@ -1,0 +1,25 @@
+{
+  "schema": "uor.foundation.github-ruleset-list-observation/v1",
+  "date": "2026-11-22",
+  "status": "IN_PROGRESS",
+  "method": "Read-only GET /repos/{owner}/{repo}/rulesets through connected GitHub app, public repositories individually; branch-protection endpoint for compression returned 403; all effective controls/merges/host gates are NOT verified from list alone.",
+  "publicNonArchived": [],
+  "privateNonArchivedAggregate": {
+    "repositories": 4,
+    "namesWithheld": true,
+    "rulesetQueriesCompleted": 0,
+    "rulesetCount": 0,
+    "errors": 0
+  },
+  "archivedPublicNotExamined": 3,
+  "detailCaseStudies": {
+    "compression": "https://github.com/UOR-Foundation/compression/issues/170",
+    "foundryWeb": "https://github.com/UOR-Foundation/foundry-web/issues/49"
+  },
+  "notes": [
+    "Ruleset listings are configuration evidence. Conditions and requirement semantics need individual detail fetches, and classic branch-protection API may be inaccessible to the integration.",
+    "GitHub ruleset bypass information is not permission to bypass. No settings are modified.",
+    "Every repository has its own observation result; any 403 must remain UNKNOWN, not zero."
+  ],
+  "roi": "NOT_MEASURED"
+}

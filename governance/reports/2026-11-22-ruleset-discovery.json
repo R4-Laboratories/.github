@@ -483,7 +483,14 @@
             "reviewPolicies": []
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "5e2146863b7a29dd787c8383fdc97acc1bdd91b2",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/website",
@@ -513,7 +520,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "7da30687f11fd635f967910dfb144c187685ee79",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/compression",
@@ -619,7 +633,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "88bfaf1d7ff1709b65c923966a009c9078720665",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/uor-matmul",
@@ -684,7 +705,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "c00aa3bb34bdc7e8b0348879b5c32b4e842b1c4a",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/kappa-distribution",
@@ -707,7 +735,14 @@
             "reviewPolicies": []
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "350cab993ccc43092b6e4c2adfbbcd01e6f2f9ab",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/UORust",
@@ -738,7 +773,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "eca7ec2cc35246d3b507bef8ea2154ad77fffb76",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/foundry",
@@ -779,7 +821,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "0917e2ad05426aa4eac4cc3ca81a9977cb2bc77f",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/community",
@@ -828,7 +877,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "cde8f115e1e9e07fd8e3273e2838aecbd06cc37f",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/mnist",

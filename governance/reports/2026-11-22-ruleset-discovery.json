@@ -348,6 +348,93 @@
       "repository": "UOR-Foundation/grimoirelab-discord",
       "outcome": "read",
       "rulesets": []
+    },
+    {
+      "repository": "UOR-Foundation/PrismZED",
+      "outcome": "read",
+      "rulesets": []
+    },
+    {
+      "repository": "UOR-Foundation/talos",
+      "outcome": "read",
+      "rulesets": []
+    },
+    {
+      "repository": "UOR-Foundation/holo-search",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250407,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/foundry-web",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250404,
+          "name": "governance-6.2-t3",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        },
+        {
+          "id": 23917825,
+          "name": "protected-main-publication",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/prism-code",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250427,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/The-Foundry",
+      "outcome": "read",
+      "rulesets": []
+    },
+    {
+      "repository": "UOR-Foundation/ooo",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250424,
+          "name": "governance-6.2-t4",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/lexlean-mcp",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250414,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
     }
   ],
   "privateNonArchivedAggregate": {

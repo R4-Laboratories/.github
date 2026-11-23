@@ -36,8 +36,7 @@ repository administration.
    scope, and bypass actors. Because GitHub's ruleset GET followed by REST PUT
    does not give this tool a proven atomic conditional update, the historical
    `--apply --expected-updated-at` command is now **permanently refused**.
-3. An authorized administrator can instead use the [GitHub ruleset UI]
-   (https://github.com/UOR-Foundation/.github/rules/27250390), review **live**
+3. An authorized administrator can instead use the [GitHub ruleset UI](https://github.com/UOR-Foundation/.github/rules/27250390), review **live**
    controls again, and add the required GitHub Actions check only after a
    separately accepted settings decision. If the live ruleset has changed,
    stop and requalify; never overwrite unknown controls.

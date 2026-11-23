@@ -1,63 +1,49 @@
 # Proposed Tier 0 organization ruleset
 
-**Status:** Candidate only. Disabled, not deployed or owner-accepted.
+**Status:** Disabled candidate; not deployed or owner-accepted.
 
-This is a Foundation-wide safety floor, not a new repository class.
-Tier 1-4 requirements remain in force.
+Tier 0 is a safety floor, not a new repository class.
 
-## Candidate
+## Ruleset proposal
 
-See [the JSON payload](tier0-default-branch.json).
+- Payload: [Tier 0 JSON](tier0-default-branch.json).
+- Target: default branch in every organization repository.
+- Includes public, private and archived repositories.
+- Enforcement: `disabled`.
+- Block branch deletion.
+- Block non-fast-forward updates and force pushes.
+- No broad bypass actors.
+- No universal required CI context.
+- No new mandatory approvals.
+- No global PR requirement in the initial candidate.
 
-- Organization-level branch ruleset.
-- Target: default branch in every repository.
-- Applies to public and private repositories, including archived ones.
-- Enforcement: `disabled` until separately authorized.
-- Rules: block deletion and non-fast-forward updates.
-- Bypass actors: none.
-- Required CI contexts: none.
-- Mandatory approving reviews: none.
-- Global PR requirement: none in this candidate.
+## Existing governance obligations
 
-Existing Tier 1-3 PR and CI obligations remain unchanged.
-Tier 4 currently recommends PRs rather than requiring them.
-Do not silently elevate Tier 4 or require universal bootstrap.
+- Tier 1-3 PR and CI requirements remain unchanged.
+- Tier 4 currently recommends PRs.
+- Local rulesets can add stronger requirements.
+- Local rulesets cannot weaken the organization floor.
+- Do not require universal bootstrap for all repositories.
 
-## Authorization and deployment
+## Owner-controlled rollout
 
 1. Verify GitHub Team or Enterprise organization eligibility.
 2. Obtain authenticated Foundation Owner acceptance.
-3. Recheck effective rules and automation dependencies.
-4. Qualify a disposable test repository and negative controls.
-5. Create the disabled ruleset using an authorized owner token.
-6. Read back organization settings and repository targeting.
-7. Separately approve activation and verify the new controls.
-8. Record false blocks, coverage, CI cost and merge latency.
+3. Verify the target repository and automation inventory.
+4. Test a disposable repository with positive and negative cases.
+5. Create the ruleset in disabled mode using owner authority.
+6. Read back its configuration and target membership.
+7. Separately approve and activate the ruleset.
+8. Verify protection on Tier 1-4 representative repositories.
+9. Record runner minutes, false blocks and merge latency.
 
-To create the candidate in **disabled** state, an authorized owner
-may run:
+## Scope and evidence
 
-```bash
-gh api -X POST orgs/UOR-Foundation/rulesets \
-  --input governance/rulesets/tier0-default-branch.json
-```
-
-Do not run this before verifying authority, plan and target scope.
-The connected GitHub integration cannot mutate organization settings.
-
-## Boundaries and evidence
-
-- The payload models the documented organization ruleset API.
-- GitHub UI import compatibility is not independently qualified.
-- Rulesets stack: local rules may strengthen, not weaken the floor.
-- No GitHub organization ruleset has been installed by this PR.
-- All repo-level status checks remain separately applicable.
-- No private repository identities are published here.
-- No privileged exceptions are implicitly authorized.
-- Six previously unprotected public default branches were
-  rechecked and confirmed on 2026-11-23.
-- Actions minutes, merge latency and financial ROI: `NOT_MEASURED`.
-
-See [GitHub organization ruleset documentation][docs].
-
-[docs]: https://docs.github.com/en/organizations/managing-organization-settings/creating-rulesets-for-repositories-in-your-organization
+- This JSON follows GitHub's organization ruleset API shape.
+- The GitHub UI import path is not independently validated.
+- The connected GitHub app cannot change organization rulesets.
+- No organization ruleset was installed through this PR.
+- Six public default branches were confirmed unprotected.
+- Their last live check was 2026-11-23.
+- No private repository names are published here.
+- Measured financial and CI ROI: `NOT_MEASURED`.

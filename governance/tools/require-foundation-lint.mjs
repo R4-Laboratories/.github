@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 /**
- * Owner-operated, narrowly scoped repair for Foundation ruleset 27250390.
- * Default is READ-ONLY. An explicit --apply and exact ruleset revision are needed to write.
+ * Read-only, narrowly scoped proposal for Foundation ruleset 27250390.
+ * No GitHub ruleset write is exposed: a GET followed by PUT has no verified
+ * atomic precondition and can overwrite another actor's concurrent changes.
  * This is not a Qortara authority decision or a general-purpose ruleset updater.
  */
 import { execFileSync } from 'node:child_process';
@@ -86,33 +87,21 @@ export function verifyResult(before, after) {
     refuse('post-write readback differs from intended tightened rules');
 }
 
-function gh(args, input) {
+function gh(args) {
   return JSON.parse(execFileSync('gh', ['api', ...args], {
-    input, encoding: 'utf8', maxBuffer: 2_000_000,
-    stdio: ['pipe', 'pipe', 'pipe'],
+    encoding: 'utf8', maxBuffer: 2_000_000,
+    stdio: ['ignore', 'pipe', 'pipe'],
   }));
 }
 
 function main(args) {
-  const apply = args.includes('--apply');
-  const pos = args.indexOf('--expected-updated-at');
-  const revisionPos = pos >= 0 ? pos + 1 : -1;
-  const allowed = new Set(['--apply', '--expected-updated-at']);
-  if (args.some(a => a.startsWith('--') && !allowed.has(a)) ||
-      args.some((a, i) => i !== revisionPos && !a.startsWith('--')))
-    refuse('unknown argument');
-  if (args.filter(x => x === '--apply').length !== Number(apply) ||
-      args.filter(x => x === '--expected-updated-at').length !== Number(pos >= 0))
-    refuse('duplicate argument');
-  const expectedRevision = pos >= 0 ? args[revisionPos] : null;
-  if (apply && (!expectedRevision || expectedRevision.startsWith('--')))
-    refuse('owner must specify --expected-updated-at from a reviewed dry run');
-  if (!apply && pos >= 0) refuse('revision flag only applies with --apply');
+  if (args.includes('--apply') || args.includes('--expected-updated-at'))
+    refuse('ruleset write disabled: REST PUT has no verified atomic precondition; use an authorized GitHub settings operation');
+  if (args.length !== 0)
+    refuse('unsupported argument: only read-only dry-run planning is available');
 
   const original = gh([RULESET_PATH]);
   const plan = prepare(original);
-  if (apply && original.updated_at !== expectedRevision)
-    refuse('ruleset revision changed since owner approval; dry-run again');
   for (const proof of PROOFS)
     verifyCheckEvidence(gh(['repos/UOR-Foundation/.github/commits/' +
       proof.sha + '/check-runs?per_page=100']), proof.sha);
@@ -121,18 +110,12 @@ function main(args) {
     return;
   }
   process.stdout.write(JSON.stringify({
-    ruleset: RULESET_PATH, mode: apply ? 'apply' : 'dry-run',
+    ruleset: RULESET_PATH, mode: 'dry-run',
     expectedUpdatedAt: original.updated_at, addRequiredCheck: REQUIRED,
     existingRulesRetained: original.rules.map(r => r.type),
     bypassActorsRetained: original.bypass_actors.map(a => a.actor_type),
-    note: 'Owner must test absent/failing checks and merge behavior after application.',
+    note: 'Plan only. Owner must apply using an authorized GitHub settings operation, inspect readback and prove negative merge behavior.',
   }, null, 2) + '\n');
-  if (!apply) return;
-  const fresh = gh([RULESET_PATH]);
-  if (!same(fresh, original)) refuse('concurrent ruleset update detected; no write');
-  gh(['-X', 'PUT', RULESET_PATH, '--input', '-'], JSON.stringify(plan.payload));
-  verifyResult(original, gh([RULESET_PATH]));
-  process.stdout.write('Readback verified: original PR and bypass rules retained, lint required.\n');
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {

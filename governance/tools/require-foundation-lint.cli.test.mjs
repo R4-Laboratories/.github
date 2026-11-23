@@ -92,17 +92,23 @@ cliTest('expired owner-approved revision makes no writes', () => withMock(({ run
   assert.match(result.stderr, /REFUSED/);
   assert.equal(readFileSync(writes, 'utf8'), '');
 }));
-cliTest('explicit matching revision writes once and verifies readback', () => withMock(({ run, writes, rule }) => {
+cliTest('matching owner-reviewed timestamp still cannot perform non-atomic PUT', () => withMock(({ run, writes, rule }) => {
+  const before = readFileSync(rule, 'utf8');
   const result = run(['--apply', '--expected-updated-at', baseline.updated_at]);
-  assert.equal(result.status, 0, result.stderr);
-  assert.match(result.stdout, /Readback verified/);
-  assert.equal(readFileSync(writes, 'utf8'), 'PUT\n');
-  const after = JSON.parse(readFileSync(rule, 'utf8'));
-  assert.deepEqual(after.rules.map(x => x.type), [
-    'pull_request', 'non_fast_forward', 'required_status_checks',
-  ]);
-  const second = run();
-  assert.equal(second.status, 0, second.stderr);
-  assert.match(second.stdout, /Already configured/);
-  assert.equal(readFileSync(writes, 'utf8'), 'PUT\n');
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /REFUSED: ruleset write disabled/);
+  assert.equal(readFileSync(writes, 'utf8'), '');
+  assert.equal(readFileSync(rule, 'utf8'), before);
+}));
+cliTest('revision-only and unknown args refuse without GitHub writes', () => withMock(({ run, writes }) => {
+  for (const args of [
+    ['--expected-updated-at', baseline.updated_at],
+    ['--apply'],
+    ['--unknown'],
+  ]) {
+    const result = run(args);
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, /REFUSED/);
+  }
+  assert.equal(readFileSync(writes, 'utf8'), '');
 }));

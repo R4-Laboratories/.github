@@ -54,48 +54,28 @@ It applies to:
 | Repository Maintainer | Day-to-day repo health, review, and release |
 | Contributor           | Accepted changes and project improvements   |
 
-**Organizational owner** means a person whose organizational decision authority
-has been established by an authenticated Foundation owner record or accepted
-delegation. Repository `admin` permission alone does not confer the Owner role.
-A CODEOWNERS entry does not by itself establish organization ownership.
-
-**Repository maintainer** means a named GitHub account explicitly appointed by
-an authorized Owner for a stated repository or domain scope. A maintainer is
-responsible for triage, review, release and ongoing maintenance within that
-scope. `admin` or `write` access, a submitted PR, or being named in CODEOWNERS
-is not sufficient evidence of an accepted appointment.
-
-**Contributor** means an individual whose substantive contribution has been
-accepted by the Foundation. A merged PR is the ordinary objective evidence, but
-an accepted direct commit, documentation change, security fix or substantive
-review may also qualify with an attributable acceptance record. An open or
-unmerged PR makes someone a *participant*, not yet a Contributor.
-
-**Discord parity** requires independent matching of GitHub handles to the
-correct Discord accounts before assigning a privileged role. Discord display
-names alone are not stable identities. Do not publish private Discord IDs or
-mappings in public governance files without separate authorization. Human roles
-must not be granted automatically to unverified bot accounts.
+- **Owner:** Accepted Foundation decision authority, not GitHub admin alone.
+- **Maintainer:** An Owner-appointed GitHub account with defined scope.
+- **Contributor:** Accepted substantive work, ordinarily a merged PR.
+- **Participant:** Submitted work without recorded acceptance.
+- Other accepted work needs attributable evidence of acceptance.
+- Admin access and CODEOWNERS do not appoint a Maintainer.
+- Discord roles require verified GitHub-to-Discord account pairing.
+- Do not publish private Discord IDs or mappings in public files.
+- Do not assign human roles to unverified bot or shared accounts.
 
 ### 4.2 Appointments and evidence
 
-For each active repository, the root `MAINTAINERS.md` must distinguish: (1)
-accountable owner or `NOT_ESTABLISHED`, (2) appointed maintainer GitHub handles
-and repository scope, (3) accepted contributors and evidence of acceptance, and
-(4) the approval authority and date or a clear pending state. The document is a
-*directory of evidence*, not a GitHub permission grant or a substitute for
-authentication. Do not infer appointments from legacy broad administrative
-grants. Where an owner has not accepted a maintainer, keep the appointment
-`NOT_ESTABLISHED` and escalate it rather than inventing a name or silently using
-a bot.
-
-Changes to ownership, scope and privileged role require source-bound Owner
-acceptance; role-directory edits alone cannot authorize them.
-Repository-specific accepted policy may impose stricter requirements. New
-repository initialization must include the directory; existing active
-repositories should be brought into conformance through qualified document-only
-PRs without weakening applicable CI and security gates. Private repository
-details remain confined to authorized private records.
+- Active repositories need a root `MAINTAINERS.md` directory.
+- Record Owner authority, Maintainer handles and scope, and Contributors.
+- Cite acceptance evidence for each appointment and contribution.
+- Use `NOT_ESTABLISHED` for unresolved roles or authority.
+- Do not infer appointments from broad legacy GitHub permissions.
+- Owner acceptance is required for role authority and scope changes.
+- The directory records evidence; it does not grant platform permissions.
+- Use qualified PRs without weakening existing CI and security gates.
+- Keep private repository details in authorized private records.
+- Apply stricter accepted repository-specific policy where applicable.
 
 ### 4.3 Escalation
 
@@ -129,10 +109,9 @@ details remain confined to authorized private records.
 | `MAINTAINERS.md`    |  Req   |  Req   |  Req   |  Req   |
 | CI workflow          |  Req   |  Req   |  Rec   |  Opt   |
 
-The `MAINTAINERS.md` requirement applies to active and maintenance-stage
-repositories. Archived repositories retain their existing historical state
-unless an owner-authorized restoration provides a new governance scope. The
-file's presence is not evidence of an accepted maintainer appointment.
+- `MAINTAINERS.md` applies to active and maintenance-stage repositories.
+- Archived repositories are exempt without accepted restoration.
+- File presence alone does not prove an accepted maintainer appointment.
 
 ### 6.2 Branch Protection Rules
 

@@ -1628,7 +1628,12 @@
     "rulesetQueriesCompleted": 4,
     "rulesetCount": 0,
     "activeRulesetCount": 0,
-    "errors": 0
+    "errors": 0,
+    "branchMetadataQueriesCompleted": 3,
+    "protectedBranchCount": 0,
+    "unprotectedBranchCount": 3,
+    "classicProtectionEnabled": 0,
+    "branchMetadataErrors": 1
   },
   "archivedPublicNotExamined": 3,
   "detailCaseStudies": {

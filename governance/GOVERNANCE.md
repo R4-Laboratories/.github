@@ -39,7 +39,7 @@ It applies to:
 ## 3. Guiding Principles
 
 - **Open by default** - decisions and process are visible.
-- **Clear ownership** - every repo identifies maintainers or records an unresolved owner appointment.
+- **Clear ownership** - every repo records named or pending maintainers.
 - **Pull request before merge** - no direct pushes to protected branches;
   required checks gate every merge.
 - **Bias for action** - small PRs, fast feedback, practical decisions.

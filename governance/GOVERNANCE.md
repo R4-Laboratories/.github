@@ -106,7 +106,7 @@ It applies to:
 | `CODE_OF_CONDUCT.md` |  Req   |  Req   |  Rec   |  Opt   |
 | `SECURITY.md`        |  Req   |  Req   |  Opt   |  Opt   |
 | `.github/CODEOWNERS` |  Req   |  Req   |  Opt   |  Opt   |
-| `MAINTAINERS.md`    |  Req   |  Req   |  Req   |  Req   |
+| `MAINTAINERS.md`     |  Req   |  Req   |  Req   |  Req   |
 | CI workflow          |  Req   |  Req   |  Rec   |  Opt   |
 
 - `MAINTAINERS.md` applies to active and maintenance-stage repositories.

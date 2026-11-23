@@ -1,0 +1,185 @@
+{
+  "schema": "uor.foundation.codeowners-readback/v1",
+  "observedDate": "2026-11-23",
+  "snapshotRole": "POST_REMEDIATION_POINT_IN_TIME_READBACK_NOT_ENFORCEMENT_CERTIFICATION",
+  "predecessor": "governance/reports/2026-11-23-codeowners-readback.json",
+  "originalBaseline": "governance/reports/2026-11-22-tier-and-file-controls.json",
+  "scope": {
+    "cohort": "The same 18 active public Tier 1/2 repositories recorded in the 2026-11-22 tier-and-file-controls inventory",
+    "size": 18,
+    "cohortClassificationRefreshed": false
+  },
+  "method": "Connected GitHub contents reads of .github/CODEOWNERS on each of the named 18 main branches. For both absent repositories independently checked root CODEOWNERS and docs/CODEOWNERS. Positive reads record exact Git blob SHA; negative 404 reads are not bound to a single default-branch commit. All reads are non-atomic across repositories.",
+  "summary": {
+    "baselinePresent": 13,
+    "priorSnapshotPresent": 14,
+    "present": 16,
+    "absent": 2,
+    "presentPercentageRounded": 88.9,
+    "coverageGainRepositories": 3,
+    "coverageGainPercentagePointsRounded": 16.7,
+    "mandatoryApprovingReviewCountChange": 0,
+    "realRequiredCheckCoverageChange": "NOT_VERIFIED",
+    "financialROI": "NOT_MEASURED",
+    "ciRunnerMinuteROI": "NOT_MEASURED",
+    "mergeLatencyROI": "NOT_MEASURED"
+  },
+  "acceptedChanges": [
+    {
+      "repository": "UOR-Foundation/prismpm",
+      "pullRequest": "https://github.com/UOR-Foundation/prismpm/pull/846",
+      "mergeCommit": "3ceb6336c2aba5fec22a7e65a394d2c478b3ba09",
+      "qualification": "4 of 4 workflow families green"
+    },
+    {
+      "repository": "UOR-Foundation/uor-addr",
+      "pullRequest": "https://github.com/UOR-Foundation/uor-addr/pull/33",
+      "mergeCommit": "161458a044639e1ebe3fe9177b9ef2915e76f2b2",
+      "qualification": "13 applicable jobs green; scheduled/manual real-model job skipped",
+      "security": "Cargo-generated url 2.5.9; earlier patched rustls-webpki and webpki-roots retained; old branch closed unmerged"
+    },
+    {
+      "repository": "UOR-Foundation/uor-matmul",
+      "pullRequest": "https://github.com/UOR-Foundation/uor-matmul/pull/44",
+      "mergeCommit": "235e6754f2d9ea643cdcd7b7897f46d29c1b9af7",
+      "qualification": "12 of 12 jobs green, including cargo-deny, just vv and required",
+      "security": "Current Cargo.lock keeps non-yanked private-gemm-x86 0.1.22; old branch closed unmerged"
+    }
+  ],
+  "present": [
+    {
+      "repository": "UOR-Foundation/community",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/compression",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "fb0e48225ac37829e06e1bb86505cacb5f41d8c7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/foundry",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/holo-search",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/kappa-registry",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/lexlean-mcp",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/mcp",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/nest-uor",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/prism",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/prism-code",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/prismpm",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/uor-addr",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/uor-foundry",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/uor-framework",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/uor-jcs-nfc",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    },
+    {
+      "repository": "UOR-Foundation/uor-matmul",
+      "path": ".github/CODEOWNERS",
+      "blobSha": "efbb62949cc6b506b65e17ee2c946608b97103b7",
+      "observedOwnerPattern": "* @afflom"
+    }
+  ],
+  "absent": [
+    {
+      "repository": "UOR-Foundation/lexlean",
+      "testedPaths": [
+        ".github/CODEOWNERS",
+        "CODEOWNERS",
+        "docs/CODEOWNERS"
+      ],
+      "result": "not_found_on_main"
+    },
+    {
+      "repository": "UOR-Foundation/template",
+      "testedPaths": [
+        ".github/CODEOWNERS",
+        "CODEOWNERS",
+        "docs/CODEOWNERS"
+      ],
+      "result": "not_found_on_main"
+    }
+  ],
+  "openAdmission": {
+    "UOR-Foundation/lexlean": "CODEOWNERS-only PR #617 ready against release/v0.5; requires native exact-head CI, accepted release-line merge and governed release cut before main readback; prior mixed licensing PR #531 closed unmerged",
+    "UOR-Foundation/template": "CODEOWNERS-only PR #116 remains draft: owner and amendment authority NOT_ESTABLISHED; issue #114 tracks authenticated owner decision; template.lock does not bind CODEOWNERS"
+  },
+  "limitations": [
+    "Presence and blob identity do not prove effective GitHub code-owner request routing or mandatory approvals.",
+    "Owner/branch rules and real required CI contexts were not changed by this report; enforcement gap belongs to Foundation #28.",
+    "No independent Qortara runtime governance attestation or release admission was performed by this readback.",
+    "All repository reads are point-in-time and non-atomic; an absent-path result is not anchored to an immutable default-branch commit.",
+    "No controlled per-PR runner-time, cost, or merge-latency before/after comparison was collected."
+  ],
+  "tracking": [
+    "https://github.com/UOR-Foundation/.github/issues/19",
+    "https://github.com/UOR-Foundation/.github/issues/26",
+    "https://github.com/UOR-Foundation/.github/issues/28",
+    "https://github.com/UOR-Foundation/lexlean/pull/617",
+    "https://github.com/UOR-Foundation/template/issues/114"
+  ]
+}

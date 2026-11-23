@@ -99,8 +99,6 @@ Private repository details remain confined to authorized private records.
 
 ### 4.3 Escalation
 
-### 4.2 Escalation
-
 | Situation              | Path                                             |
 | ---------------------- | ------------------------------------------------ |
 | PR stalled             | Ping maintainers, then escalate to owners        |

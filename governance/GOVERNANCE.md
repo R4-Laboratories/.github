@@ -129,6 +129,11 @@ Private repository details remain confined to authorized private records.
 | `MAINTAINERS.md`     |  Req   |  Req   |  Req   |  Req   |
 | CI workflow          |  Req   |  Req   |  Rec   |  Opt   |
 
+The `MAINTAINERS.md` requirement applies to active and maintenance-stage
+repositories. Archived repositories retain their existing historical state
+unless an owner-authorized restoration provides a new governance scope.
+The file's presence is not evidence of an accepted maintainer appointment.
+
 ### 6.2 Branch Protection Rules
 
 | Rule                       | Tier 1 | Tier 2 | Tier 3 | Tier 4 |

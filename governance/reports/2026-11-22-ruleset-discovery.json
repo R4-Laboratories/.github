@@ -253,6 +253,101 @@
           "sourceType": "Repository"
         }
       ]
+    },
+    {
+      "repository": "UOR-Foundation/mnist",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250419,
+          "name": "governance-6.2-t3",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/calculator-example",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250395,
+          "name": "governance-6.2-t3",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/nest-uor",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250423,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/mcp",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250418,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        },
+        {
+          "id": 25755789,
+          "name": "main: merge queue and required checks",
+          "target": "branch",
+          "enforcement": "disabled",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/uor-foundry",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250435,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/malachite-usdc",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250416,
+          "name": "governance-6.2-t4",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/Governance",
+      "outcome": "read",
+      "rulesets": []
+    },
+    {
+      "repository": "UOR-Foundation/grimoirelab-discord",
+      "outcome": "read",
+      "rulesets": []
     }
   ],
   "privateNonArchivedAggregate": {

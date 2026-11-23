@@ -1,7 +1,8 @@
 # MAINTAINERS.md template
 
-> Template only. No appointment or authority is established by copying this file.
-> The accountable Foundation owner must accept each maintainer appointment.
+> Template only. No appointment or authority is established by copying this
+> file. The accountable Foundation owner must accept each maintainer
+> appointment.
 
 ## Scope and status
 
@@ -22,22 +23,22 @@ No maintainer appointments established yet.
 
 After accepted appointment, enter one line per maintainer with:
 
-| GitHub handle | Scope | Accepted by and when | Evidence |
-| --- | --- | --- | --- |
-| `NOT_ESTABLISHED` | `NOT_ESTABLISHED` | `NOT_ESTABLISHED` | `NOT_ESTABLISHED` |
+| GitHub handle     | Scope             | Accepted by and when | Evidence          |
+| ----------------- | ----------------- | -------------------- | ----------------- |
+| `NOT_ESTABLISHED` | `NOT_ESTABLISHED` | `NOT_ESTABLISHED`    | `NOT_ESTABLISHED` |
 
 Do not infer appointments from administrative access or a CODEOWNERS file.
 
 ## Contributors
 
-List *accepted* substantive contributions, not every submitted PR. A
-merged PR can be cited directly. For accepted direct commits, reviews, security
-work or documentation, cite evidence of acceptance. No contribution may be
-invented to satisfy a directory check.
+List *accepted* substantive contributions, not every submitted PR. A merged PR
+can be cited directly. For accepted direct commits, reviews, security work or
+documentation, cite evidence of acceptance. No contribution may be invented to
+satisfy a directory check.
 
-| GitHub handle | Accepted contribution | Evidence |
-| --- | --- | --- |
-| `NOT_ESTABLISHED` | `NOT_ESTABLISHED` | `NOT_ESTABLISHED` |
+| GitHub handle     | Accepted contribution | Evidence          |
+| ----------------- | --------------------- | ----------------- |
+| `NOT_ESTABLISHED` | `NOT_ESTABLISHED`     | `NOT_ESTABLISHED` |
 
 ## Discord identity review
 

@@ -1,8 +1,8 @@
 {
   "schema": "uor.foundation.github-ruleset-list-observation/v1",
   "date": "2026-11-22",
-  "status": "IN_PROGRESS",
-  "method": "Read-only GET /repos/{owner}/{repo}/rulesets through connected GitHub app, public repositories individually; branch-protection endpoint for compression returned 403; all effective controls/merges/host gates are NOT verified from list alone.",
+  "status": "COMPLETE_READ_ONLY_DISCOVERY_NOT_ENFORCEMENT_CERTIFICATION",
+  "method": "Read-only GitHub REST via linked GitHub integration: list 35 public non-archived repository rulesets; inspect all 38 ruleset details and active/disabled controls; read all 35 main branches for protected flag, SHA and classic status-context summary. Four private ruleset lists were queried and branch metadata checked where accessible, only aggregate published. Three archived public repositories excluded from branch/control audit.",
   "publicNonArchived": [
     {
       "repository": "UOR-Foundation/uor-framework",
@@ -1641,9 +1641,85 @@
     "foundryWeb": "https://github.com/UOR-Foundation/foundry-web/issues/49"
   },
   "notes": [
-    "Ruleset listings are configuration evidence. Conditions and requirement semantics need individual detail fetches, and classic branch-protection API may be inaccessible to the integration.",
-    "GitHub ruleset bypass information is not permission to bypass. No settings are modified.",
-    "Every repository has its own observation result; any 403 must remain UNKNOWN, not zero."
+    "All 35 public ruleset listings and 38 individual details were read successfully; direct main branch SHA was obtained for all 35. This is a series of point-in-time observations, not a transactionally atomic snapshot.",
+    "An active PR/non-fast-forward ruleset with zero required-status contexts does not enforce passing CI, even if CI workflows run voluntarily. Classic branch protection can separately supply required contexts and is counted when its branch metadata reports enabled.",
+    "GitHub's complete branch-protection admin endpoint returned 403 to this integration; its branch metadata still exposes protected flag, classic protection enabled flag and classic status-check contexts.",
+    "The presence of a required-context string in a ruleset is not proof of actual successful execution. Stale names and wrong app IDs require check-run readback, illustrated by separate Compression and Foundry Web issue evidence.",
+    "Ruleset bypass fields are excluded from this public inventory; no bypass or administrative mutation was performed.",
+    "Zero or absent repository-scoped rulesets does not prove lack of other host-side controls, but main protected=false combined with no active rulesets warrants owner review.",
+    "Four private repositories are represented only in a non-identifying aggregate; one main branch metadata query was unavailable and must remain UNKNOWN.",
+    "Qortara native checks, authenticated owner acceptance, application/runtime production outcomes and ROI are not proven by this report."
   ],
-  "roi": "NOT_MEASURED"
+  "roi": {
+    "status": "NOT_MEASURED",
+    "riskCoverageBaseline": "12 of 23 classified Tier 1-3 public active repos expose at least one required-status context",
+    "mitigationBenefitHypothesis": "Close 11 missing required-context configurations without increasing duplicate CI execution",
+    "verifiedLaborTimeSaved": null,
+    "verifiedRunnerMinutesSaved": null,
+    "verifiedFinancialSavings": null
+  },
+  "summary": {
+    "publicNonArchived": 35,
+    "privateNonArchived": 4,
+    "archivedPublicNotExamined": 3,
+    "rulesetListingsReadPublic": 35,
+    "individualRulesetDetailsRead": 38,
+    "activePublicRulesets": 35,
+    "disabledPublicRulesets": 3,
+    "publicWithAnyActiveRuleset": 29,
+    "publicWithNoActiveRuleset": 6,
+    "publicMainProtected": 29,
+    "publicMainUnprotected": 6,
+    "publicClassicProtectionEnabled": 3,
+    "tier1To3PublicActive": 23,
+    "tier1To3WithObservableRequiredStatusContexts": 12,
+    "tier1To3WithoutObservableRequiredStatusContexts": 11,
+    "tier1To3MissingStatusByTier": {
+      "tier-1-core": [
+        "UOR-Foundation/uor-framework",
+        "UOR-Foundation/prism",
+        "UOR-Foundation/lexlean",
+        "UOR-Foundation/prismpm",
+        "UOR-Foundation/uor-jcs-nfc"
+      ],
+      "tier-2-impl": [
+        "UOR-Foundation/nest-uor",
+        "UOR-Foundation/holo-search"
+      ],
+      "tier-3-presentation": [
+        "UOR-Foundation/website",
+        "UOR-Foundation/mnist",
+        "UOR-Foundation/calculator-example",
+        "UOR-Foundation/.github"
+      ]
+    },
+    "publicUnprotectedRepositories": [
+      "UOR-Foundation/Governance",
+      "UOR-Foundation/grimoirelab-discord",
+      "UOR-Foundation/PrismZED",
+      "UOR-Foundation/talos",
+      "UOR-Foundation/The-Foundry",
+      "UOR-Foundation/uor-comms"
+    ],
+    "privateAggregate": {
+      "repositories": 4,
+      "namesWithheld": true,
+      "rulesetQueriesCompleted": 4,
+      "rulesetCount": 0,
+      "activeRulesetCount": 0,
+      "errors": 0,
+      "branchMetadataQueriesCompleted": 3,
+      "protectedBranchCount": 0,
+      "unprotectedBranchCount": 3,
+      "classicProtectionEnabled": 0,
+      "branchMetadataErrors": 1
+    }
+  },
+  "related": [
+    "https://github.com/UOR-Foundation/.github/issues/19",
+    "https://github.com/UOR-Foundation/.github/issues/24",
+    "https://github.com/UOR-Foundation/.github/issues/28",
+    "https://github.com/UOR-Foundation/compression/issues/170",
+    "https://github.com/UOR-Foundation/foundry-web/issues/49"
+  ]
 }

@@ -1,73 +1,63 @@
-# Proposed Foundation Tier 0 ruleset
+# Proposed Tier 0 organization ruleset
 
-**Status:** Candidate only. Not deployed or owner-accepted.
+**Status:** Candidate only. Disabled, not deployed or owner-accepted.
 
-The Foundation minimum is an **organization-level safety floor**, not another
-repository tier. Its rules stack with the existing Tier 1-4 policies.
-[GitHub documents this layering][org-rulesets].
+This is a Foundation-wide safety floor, not a new repository class.
+Tier 1-4 requirements remain in force.
 
-## Candidate payload
+## Candidate
 
-See [tier0-default-branch.json](tier0-default-branch.json).
+See [the JSON payload](tier0-default-branch.json).
 
-The JSON models a GitHub organization ruleset creation request with:
-
-- Target: default branch in every organization repository.
-- Enforcement: `disabled` until explicit authorized activation.
+- Organization-level branch ruleset.
+- Target: default branch in every repository.
+- Applies to public and private repositories, including archived ones.
+- Enforcement: `disabled` until separately authorized.
 - Rules: block deletion and non-fast-forward updates.
-- Bypass actors: none declared.
-- Required CI contexts: none, because job identities differ by repository.
-- Mandatory PR approvals: none.
-- Mandatory PR requirement: not part of this initial safety-floor candidate.
+- Bypass actors: none.
+- Required CI contexts: none.
+- Mandatory approving reviews: none.
+- Global PR requirement: none in this candidate.
 
-Blocking branch deletion or force pushes is independent of whether CI exists.
-This all-repository targeting includes archived and private repositories.
-Archived branches remain read-only in ordinary GitHub operation.
-No private repository names or custom permissions are exposed by this file.
+Existing Tier 1-3 PR and CI obligations remain unchanged.
+Tier 4 currently recommends PRs rather than requiring them.
+Do not silently elevate Tier 4 or require universal bootstrap.
 
-## Applicability and policy interaction
+## Authorization and deployment
 
-- The current Foundation framework remains authoritative until amended.
-- Tier 1-3 PR and CI requirements remain obligations of their local rulesets.
-- Tier 4 currently recommends PRs; this Tier 0 payload does not silently
-  elevate that recommendation to an organization mandate.
-- Additional tier-specific rules may be stricter but cannot relax Tier 0.
-- A later PR-required baseline needs a separately accepted owner decision.
-- Do not require one universal bootstrap job or a status-check context that
-  is absent from some repositories.
-- Repository topics are descriptive; for durable tier targeting, prefer
-  accepted GitHub custom repository properties where the plan permits them.
+1. Verify GitHub Team or Enterprise organization eligibility.
+2. Obtain authenticated Foundation Owner acceptance.
+3. Recheck effective rules and automation dependencies.
+4. Qualify a disposable test repository and negative controls.
+5. Create the disabled ruleset using an authorized owner token.
+6. Read back organization settings and repository targeting.
+7. Separately approve activation and verify the new controls.
+8. Record false blocks, coverage, CI cost and merge latency.
 
-## Activation and verification
+To create the candidate in **disabled** state, an authorized owner
+may run:
 
-1. Verify the organization is on GitHub Team or Enterprise and an actual
-   organization owner approves the exact candidate revision.
-2. Recheck the current effective rules for all targeted repositories,
-   including private results through authorized private channels.
-3. Test repository creation, PR merge, attempted force push, and branch
-   deletion on a disposable sandbox repository before broad activation.
-4. Verify the proposed rules do not block authorized existing automations,
-   merge queues or emergency response. Record any accepted break-glass path.
-5. An authorized owner may create the **disabled** ruleset with:
+```bash
+gh api -X POST orgs/UOR-Foundation/rulesets \
+  --input governance/rulesets/tier0-default-branch.json
+```
 
-   `gh api -X POST orgs/UOR-Foundation/rulesets --input governance/rulesets/tier0-default-branch.json`
+Do not run this before verifying authority, plan and target scope.
+The connected GitHub integration cannot mutate organization settings.
 
-6. Read back the created organization ruleset, verify target membership and
-   disabled status, then approve a separately controlled activation.
-7. After activation, confirm effective rules on representative Tier 1-4
-   repositories and deliberately verify rejection of forbidden operations.
-8. Record before/change/after for protected repositories, blocked actions,
-   false blocks, review/merge latency and Actions consumption.
+## Boundaries and evidence
 
-The authenticated GitHub app used for this report has no organization
-ruleset-write action. Adding this file does **not** create, activate or
-configure any ruleset. The ruleset payload is a proposed API shape, not a
-verified GitHub UI import or a completed policy migration.
+- The payload models the documented organization ruleset API.
+- GitHub UI import compatibility is not independently qualified.
+- Rulesets stack: local rules may strengthen, not weaken the floor.
+- No GitHub organization ruleset has been installed by this PR.
+- All repo-level status checks remain separately applicable.
+- No private repository identities are published here.
+- No privileged exceptions are implicitly authorized.
+- Six previously unprotected public default branches were
+  rechecked and confirmed on 2026-11-23.
+- Actions minutes, merge latency and financial ROI: `NOT_MEASURED`.
 
-**Known earlier snapshot:** Six active public default branches were
-unprotected; the live check repeated on 2026-11-23 confirmed all six. This
-payload has no effect until the organization owner actually installs and
-activates it. Measured financial, Actions-minute and latency ROI are
-`NOT_MEASURED`.
+See [GitHub organization ruleset documentation][docs].
 
-[org-rulesets]: https://docs.github.com/en/organizations/managing-organization-settings/creating-rulesets-for-repositories-in-your-organization
+[docs]: https://docs.github.com/en/organizations/managing-organization-settings/creating-rulesets-for-repositories-in-your-organization

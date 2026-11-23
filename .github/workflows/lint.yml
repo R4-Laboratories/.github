@@ -26,13 +26,3 @@ jobs:
           node-version: 22
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm run lint
-      - name: Temporary failure-only pinned formatter evidence (remove before merge)
-        if: failure()
-        run: |
-          npx prettier --write governance/tools/README.md
-          python3 - <<'PY'
-          import json
-          from pathlib import Path
-          name = 'governance/tools/README.md'
-          print('P30_FORMATTED=' + json.dumps({'path': name, 'content': Path(name).read_text(encoding='utf-8')}, ensure_ascii=True))
-          PY

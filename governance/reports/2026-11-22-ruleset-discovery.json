@@ -570,14 +570,59 @@
           "name": "governance-6.2-t2",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         },
         {
           "id": 19910449,
           "name": "main",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "refs/heads/main"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "required_status_checks",
+              "non_fast_forward"
+            ],
+            "statusGates": [
+              {
+                "strict": true,
+                "contexts": [
+                  {
+                    "context": "required",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },
@@ -590,7 +635,17 @@
           "name": "governance-6.2-t4",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": []
+          }
         }
       ]
     },
@@ -603,7 +658,25 @@
           "name": "Default Main",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "deletion",
+              "non_fast_forward",
+              "pull_request"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },
@@ -616,7 +689,35 @@
           "name": "governance-6.2-t2",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "acceptance / ubuntu-24.04",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },
@@ -629,7 +730,43 @@
           "name": "governance-6.2-t2",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "acceptance / ubuntu-24.04",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "devcontainer up and replay 22/22",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "headless browser acceptance",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },
@@ -642,7 +779,24 @@
           "name": "governance-6.2-t3",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },
@@ -655,7 +809,24 @@
           "name": "governance-6.2-t3",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },

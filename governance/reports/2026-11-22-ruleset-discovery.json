@@ -1,0 +1,1725 @@
+{
+  "schema": "uor.foundation.github-ruleset-list-observation/v1",
+  "date": "2026-11-22",
+  "status": "COMPLETE_READ_ONLY_DISCOVERY_NOT_ENFORCEMENT_CERTIFICATION",
+  "method": "Read-only GitHub REST via linked GitHub integration: list 35 public non-archived repository rulesets; inspect all 38 ruleset details and active/disabled controls; read all 35 main branches for protected flag, SHA and classic status-context summary. Four private ruleset lists were queried and branch metadata checked where accessible, only aggregate published. Three archived public repositories excluded from branch/control audit.",
+  "publicNonArchived": [
+    {
+      "repository": "UOR-Foundation/uor-framework",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250436,
+          "name": "governance-6.2-t1",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "3dc2e48ee8a1b662d1e1df7231747f7d3bb7d817",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/prism",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250425,
+          "name": "governance-6.2-t1",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "95a2193b9a705796a1452962153b7711844b7ee7",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/uor-r4",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250443,
+          "name": "governance-6.2-t4",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": []
+          }
+        },
+        {
+          "id": 19597522,
+          "name": "main: required checks + merge queue",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "refs/heads/main"
+            ],
+            "ruleTypes": [
+              "required_status_checks",
+              "merge_queue"
+            ],
+            "statusGates": [
+              {
+                "strict": true,
+                "contexts": [
+                  {
+                    "context": "fmt / clippy / tests / no_std / κ",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "cargo audit",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "fuzz smoke (nightly libfuzzer)",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "wasm-pack build (dashboard facade, deploy.yml parity)",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "Gate C trend alarm",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": []
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "517379e477fe9e4a1d27cf42191936c407b408ec",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/f1",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250399,
+          "name": "governance-6.2-t4",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": []
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "9685db9af60ad64aa063b8fc107428594ce87cac",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/uor-addr",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250434,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "TC-05 replay round-trip",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "cargo fmt",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "runnable use-case examples",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        },
+        {
+          "id": 16612841,
+          "name": "main",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "deletion",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": []
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "c33053bf6a917b90f16bd55ea9687bf7b2cf5e33",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/kappa-registry",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250409,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "33419001ec5172ad41c8dc2f1837f5cba1ead77e",
+        "protected": true,
+        "classicProtectionEnabled": true,
+        "classicRequiredContexts": [
+          "Check, Lint, Test"
+        ]
+      }
+    },
+    {
+      "repository": "UOR-Foundation/lexlean",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250410,
+          "name": "governance-6.2-t1",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        },
+        {
+          "id": 24654881,
+          "name": "main",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "deletion",
+              "non_fast_forward",
+              "pull_request",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": true,
+                "contexts": []
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "f30b6b84d739373e27e8e429f73c09ae4146e640",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/template",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250433,
+          "name": "governance-6.2-t1",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "prism-code check and build",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "863a122547d8a93df529f602a6c742b72ca8d78f",
+        "protected": true,
+        "classicProtectionEnabled": true,
+        "classicRequiredContexts": [
+          "acceptance / ubuntu-24.04"
+        ]
+      }
+    },
+    {
+      "repository": "UOR-Foundation/prismpm",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250428,
+          "name": "governance-6.2-t1",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        },
+        {
+          "id": 25739507,
+          "name": "main: merge queue and required checks",
+          "target": "branch",
+          "enforcement": "disabled",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "refs/heads/main"
+            ],
+            "ruleTypes": [
+              "deletion",
+              "non_fast_forward",
+              "required_status_checks",
+              "merge_queue"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "Devcontainer image cache",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "Lint & Dependency Policy",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "Model & Audits",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "Fixtures & Reviewed Golden Outputs",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": []
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "5e2146863b7a29dd787c8383fdc97acc1bdd91b2",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/website",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250448,
+          "name": "governance-6.2-t3",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "7da30687f11fd635f967910dfb144c187685ee79",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/compression",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250397,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "acceptance / artifacts / ubuntu-24.04",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "acceptance / claims / ubuntu-24.04",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "acceptance / integrity / ubuntu-24.04",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "acceptance / reproducibility / ubuntu-24.04",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "acceptance / rest / ubuntu-24.04",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "acceptance / rest / ubuntu-24.04-arm",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "acceptance / varint / ubuntu-24.04",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        },
+        {
+          "id": 27830594,
+          "name": "main",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "refs/heads/main"
+            ],
+            "ruleTypes": [
+              "deletion",
+              "non_fast_forward",
+              "required_linear_history",
+              "required_status_checks",
+              "pull_request"
+            ],
+            "statusGates": [
+              {
+                "strict": true,
+                "contexts": [
+                  {
+                    "context": "acceptance / ubuntu-24.04",
+                    "integrationId": 15368
+                  },
+                  {
+                    "context": "acceptance / ubuntu-24.04-arm",
+                    "integrationId": 15368
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": true
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "88bfaf1d7ff1709b65c923966a009c9078720665",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/uor-matmul",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250442,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        },
+        {
+          "id": 19910449,
+          "name": "main",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "refs/heads/main"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "required_status_checks",
+              "non_fast_forward"
+            ],
+            "statusGates": [
+              {
+                "strict": true,
+                "contexts": [
+                  {
+                    "context": "required",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "c00aa3bb34bdc7e8b0348879b5c32b4e842b1c4a",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/kappa-distribution",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250408,
+          "name": "governance-6.2-t4",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": []
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "350cab993ccc43092b6e4c2adfbbcd01e6f2f9ab",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/UORust",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27757277,
+          "name": "Default Main",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "deletion",
+              "non_fast_forward",
+              "pull_request"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "eca7ec2cc35246d3b507bef8ea2154ad77fffb76",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/foundry",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250401,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "acceptance / ubuntu-24.04",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "0917e2ad05426aa4eac4cc3ca81a9977cb2bc77f",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/community",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250396,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "acceptance / ubuntu-24.04",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "devcontainer up and replay 22/22",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "headless browser acceptance",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "cde8f115e1e9e07fd8e3273e2838aecbd06cc37f",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/mnist",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250419,
+          "name": "governance-6.2-t3",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "515f75f9f01470df8cac095cdc22f5aebcc252c7",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/calculator-example",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250395,
+          "name": "governance-6.2-t3",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "5051dc6adb18e9ca2b6ae4ca7090e638329831ef",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/nest-uor",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250423,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "40c42d9b584609edcab0f2e53e9b41f64b9140ae",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/mcp",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250418,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "acceptance / ubuntu-24.04",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "conformance / server suite and schema oracle",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "lexlean / export json-oracle",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "lexlean / export lifecycle-oracle",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "lexlean / verify",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "prepare / compiler and toolchains",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        },
+        {
+          "id": 25755789,
+          "name": "main: merge queue and required checks",
+          "target": "branch",
+          "enforcement": "disabled",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "refs/heads/main"
+            ],
+            "ruleTypes": [
+              "deletion",
+              "non_fast_forward",
+              "required_status_checks",
+              "merge_queue"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "prepare / compiler and toolchains",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "cargo / fmt clippy audits deny test",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "lexlean / verify",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": []
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "1cac3402310d695cc3e68bb8faa5c5f78c510333",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/uor-foundry",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250435,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "acceptance / ubuntu-24.04",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "acceptance / ubuntu-24.04-arm",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "6fbb5ef41334d5258fa2e95fadcf884075c890c0",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/malachite-usdc",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250416,
+          "name": "governance-6.2-t4",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": []
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "dbc7eab1c9ee69111dcba04299821e2e78396420",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/Governance",
+      "outcome": "read",
+      "rulesets": [],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "226f4c160f0eb1664d73b982da9fd20aed19db27",
+        "protected": false,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/grimoirelab-discord",
+      "outcome": "read",
+      "rulesets": [],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "d777fa1d0d8daeb5592344b882c10a0cda7ccbbb",
+        "protected": false,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/PrismZED",
+      "outcome": "read",
+      "rulesets": [],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "a4b39c38e0056a5631a6f49f7fb13d4d1c4b6a9c",
+        "protected": false,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/talos",
+      "outcome": "read",
+      "rulesets": [],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "bd58675696f26016289fccf54147884d876440e4",
+        "protected": false,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/holo-search",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250407,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "18e876ea6ca7f15a76c83a28319d833c82740ea6",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/foundry-web",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250404,
+          "name": "governance-6.2-t3",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "acceptance / ubuntu-24.04",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "acceptance / ubuntu-24.04-arm",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        },
+        {
+          "id": 23917825,
+          "name": "protected-main-publication",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "deletion",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": true,
+                "contexts": [
+                  {
+                    "context": "bootstrap/acceptance / ubuntu-24.04",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "bootstrap/acceptance / ubuntu-24.04-arm",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": []
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "8ddccfeda8a3ec6e1ec3ee576c8ee61acace0b35",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/prism-code",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250427,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "acceptance / ubuntu-24.04",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "de841f388404ed7ecea5102df743ba183666afa4",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/The-Foundry",
+      "outcome": "read",
+      "rulesets": [],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "11964ff51a8e003dfc900903d31b0e38385216ae",
+        "protected": false,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/ooo",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250424,
+          "name": "governance-6.2-t4",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": []
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "e374815d19e0ebf14b066b231872df1ccf88b320",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/lexlean-mcp",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250414,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "prepare / compiler and toolchains",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "pull request title and commit subjects",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "scope / does the change reach the gateway",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "7e7fed410b140ccf4c7409a41aed79ba489bb80d",
+        "protected": true,
+        "classicProtectionEnabled": true,
+        "classicRequiredContexts": [
+          "acceptance / ubuntu-24.04",
+          "pull request title and commit subjects",
+          "lexlean / verify",
+          "gateway / prismpm build",
+          "gateway / prismpm build and verify",
+          "gateway / verify fixtures",
+          "gateway / images"
+        ]
+      }
+    },
+    {
+      "repository": "UOR-Foundation/.github",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250390,
+          "name": "governance-6.2-t3",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "b6028bf8fdae7c61c3612bb5164717d6fb23af13",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/uor-jcs-nfc",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250437,
+          "name": "governance-6.2-t1",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "12817ec6fa7bd56a2149d81586344d276854804b",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    },
+    {
+      "repository": "UOR-Foundation/uor-comms",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27780259,
+          "name": "Default Main",
+          "target": "branch",
+          "enforcement": "disabled",
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "deletion",
+              "non_fast_forward",
+              "pull_request"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
+        }
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "1edc0b668536d000aa76c45e5d2ae357df52285c",
+        "protected": false,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
+    }
+  ],
+  "privateNonArchivedAggregate": {
+    "repositories": 4,
+    "namesWithheld": true,
+    "rulesetQueriesCompleted": 4,
+    "rulesetCount": 0,
+    "activeRulesetCount": 0,
+    "errors": 0,
+    "branchMetadataQueriesCompleted": 3,
+    "protectedBranchCount": 0,
+    "unprotectedBranchCount": 3,
+    "classicProtectionEnabled": 0,
+    "branchMetadataErrors": 1
+  },
+  "archivedPublicNotExamined": 3,
+  "detailCaseStudies": {
+    "compression": "https://github.com/UOR-Foundation/compression/issues/170",
+    "foundryWeb": "https://github.com/UOR-Foundation/foundry-web/issues/49"
+  },
+  "notes": [
+    "All 35 public ruleset listings and 38 individual details were read successfully; direct main branch SHA was obtained for all 35. This is a series of point-in-time observations, not a transactionally atomic snapshot.",
+    "An active PR/non-fast-forward ruleset with zero required-status contexts does not enforce passing CI, even if CI workflows run voluntarily. Classic branch protection can separately supply required contexts and is counted when its branch metadata reports enabled.",
+    "GitHub's complete branch-protection admin endpoint returned 403 to this integration; its branch metadata still exposes protected flag, classic protection enabled flag and classic status-check contexts.",
+    "The presence of a required-context string in a ruleset is not proof of actual successful execution. Stale names and wrong app IDs require check-run readback, illustrated by separate Compression and Foundry Web issue evidence.",
+    "Ruleset bypass fields are excluded from this public inventory; no bypass or administrative mutation was performed.",
+    "Zero or absent repository-scoped rulesets does not prove lack of other host-side controls, but main protected=false combined with no active rulesets warrants owner review.",
+    "Four private repositories are represented only in a non-identifying aggregate; one main branch metadata query was unavailable and must remain UNKNOWN.",
+    "Qortara native checks, authenticated owner acceptance, application/runtime production outcomes and ROI are not proven by this report."
+  ],
+  "roi": {
+    "status": "NOT_MEASURED",
+    "riskCoverageBaseline": "12 of 23 classified Tier 1-3 public active repos expose at least one required-status context",
+    "mitigationBenefitHypothesis": "Close 11 missing required-context configurations without increasing duplicate CI execution",
+    "verifiedLaborTimeSaved": null,
+    "verifiedRunnerMinutesSaved": null,
+    "verifiedFinancialSavings": null
+  },
+  "summary": {
+    "publicNonArchived": 35,
+    "privateNonArchived": 4,
+    "archivedPublicNotExamined": 3,
+    "rulesetListingsReadPublic": 35,
+    "individualRulesetDetailsRead": 38,
+    "activePublicRulesets": 35,
+    "disabledPublicRulesets": 3,
+    "publicWithAnyActiveRuleset": 29,
+    "publicWithNoActiveRuleset": 6,
+    "publicMainProtected": 29,
+    "publicMainUnprotected": 6,
+    "publicClassicProtectionEnabled": 3,
+    "tier1To3PublicActive": 23,
+    "tier1To3WithObservableRequiredStatusContexts": 12,
+    "tier1To3WithoutObservableRequiredStatusContexts": 11,
+    "tier1To3MissingStatusByTier": {
+      "tier-1-core": [
+        "UOR-Foundation/uor-framework",
+        "UOR-Foundation/prism",
+        "UOR-Foundation/lexlean",
+        "UOR-Foundation/prismpm",
+        "UOR-Foundation/uor-jcs-nfc"
+      ],
+      "tier-2-impl": [
+        "UOR-Foundation/nest-uor",
+        "UOR-Foundation/holo-search"
+      ],
+      "tier-3-presentation": [
+        "UOR-Foundation/website",
+        "UOR-Foundation/mnist",
+        "UOR-Foundation/calculator-example",
+        "UOR-Foundation/.github"
+      ]
+    },
+    "publicUnprotectedRepositories": [
+      "UOR-Foundation/Governance",
+      "UOR-Foundation/grimoirelab-discord",
+      "UOR-Foundation/PrismZED",
+      "UOR-Foundation/talos",
+      "UOR-Foundation/The-Foundry",
+      "UOR-Foundation/uor-comms"
+    ],
+    "privateAggregate": {
+      "repositories": 4,
+      "namesWithheld": true,
+      "rulesetQueriesCompleted": 4,
+      "rulesetCount": 0,
+      "activeRulesetCount": 0,
+      "errors": 0,
+      "branchMetadataQueriesCompleted": 3,
+      "protectedBranchCount": 0,
+      "unprotectedBranchCount": 3,
+      "classicProtectionEnabled": 0,
+      "branchMetadataErrors": 1
+    }
+  },
+  "related": [
+    "https://github.com/UOR-Foundation/.github/issues/19",
+    "https://github.com/UOR-Foundation/.github/issues/24",
+    "https://github.com/UOR-Foundation/.github/issues/28",
+    "https://github.com/UOR-Foundation/compression/issues/170",
+    "https://github.com/UOR-Foundation/foundry-web/issues/49"
+  ]
+}

@@ -21,6 +21,17 @@ GitHub can inherit default community health files from the Foundation's public
 reports direct file presence separately from effective inherited policy,
 qualified Qortara runtime checks, and GitHub branch-protection evidence.
 
+The
+[2026-11-22 ruleset and branch-control snapshot](2026-11-22-ruleset-discovery.json)
+reads all 35 non-archived public repositories' ruleset lists, all 38 listed
+ruleset details, and current main-branch protection metadata. Private
+repositories appear only as an aggregate. Of 23 classified Tier 1-3 public
+repositories, **12** expose a required CI context through an active ruleset or
+enabled classic branch protection; **11** do not. Six public main branches are
+currently unprotected. These are configuration findings, not proof of Qortara
+host acceptance, successful product behavior, or measured ROI. See
+[required CI remediation #28](https://github.com/UOR-Foundation/.github/issues/28).
+
 It covers 39 non-archived repositories visible to the connected account: 35
 public repositories, reported individually, and four private repositories,
 reported only as an aggregate. Three archived public repositories are identified
@@ -44,9 +55,10 @@ Known Qortara-managed entrypoints and initialized journals were examined in the
 Template and UORust repositories. File presence alone does not authenticate
 owner acceptance or demonstrate completed runtime checks.
 
-Neither current branch rulesets nor effective required check names were
-independently read back for the full organization. All platform enforcement,
-complete Qortara qualification and measurable financial ROI remain unknown.
+The initial document-only inventory did not read branch rulesets. The later
+ruleset report records their configured names and conditions, but cannot prove
+that each required check has executed successfully, that Qortara approved an
+operation, or that a deployment works. Measured financial ROI remains unknown.
 
 Use [Conformance Reporting](../CONFORMANCE_REPORTING.md) to interpret
 observations and [Change Impact](../CHANGE_IMPACT_TEMPLATE.md) to record

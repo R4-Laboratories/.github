@@ -1164,7 +1164,35 @@
           "name": "governance-6.2-t2",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "acceptance / ubuntu-24.04",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },
@@ -1182,7 +1210,17 @@
           "name": "governance-6.2-t4",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": []
+          }
         }
       ]
     },
@@ -1195,7 +1233,43 @@
           "name": "governance-6.2-t2",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward",
+              "required_status_checks"
+            ],
+            "statusGates": [
+              {
+                "strict": false,
+                "contexts": [
+                  {
+                    "context": "prepare / compiler and toolchains",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "pull request title and commit subjects",
+                    "integrationId": null
+                  },
+                  {
+                    "context": "scope / does the change reach the gateway",
+                    "integrationId": null
+                  }
+                ]
+              }
+            ],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },
@@ -1208,7 +1282,24 @@
           "name": "governance-6.2-t3",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },
@@ -1221,7 +1312,24 @@
           "name": "governance-6.2-t1",
           "target": "branch",
           "enforcement": "active",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "pull_request",
+              "non_fast_forward"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     },
@@ -1234,7 +1342,25 @@
           "name": "Default Main",
           "target": "branch",
           "enforcement": "disabled",
-          "sourceType": "Repository"
+          "sourceType": "Repository",
+          "detail": {
+            "include": [
+              "~DEFAULT_BRANCH"
+            ],
+            "ruleTypes": [
+              "deletion",
+              "non_fast_forward",
+              "pull_request"
+            ],
+            "statusGates": [],
+            "reviewPolicies": [
+              {
+                "approvals": 0,
+                "codeOwnerReview": false,
+                "staleReviewDismissal": false
+              }
+            ]
+          }
         }
       ]
     }

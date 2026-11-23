@@ -914,7 +914,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "515f75f9f01470df8cac095cdc22f5aebcc252c7",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/calculator-example",
@@ -944,7 +951,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "5051dc6adb18e9ca2b6ae4ca7090e638329831ef",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/nest-uor",
@@ -974,7 +988,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "40c42d9b584609edcab0f2e53e9b41f64b9140ae",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/mcp",
@@ -1073,7 +1094,14 @@
             "reviewPolicies": []
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "1cac3402310d695cc3e68bb8faa5c5f78c510333",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/uor-foundry",
@@ -1118,7 +1146,14 @@
             ]
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "6fbb5ef41334d5258fa2e95fadcf884075c890c0",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/malachite-usdc",
@@ -1141,17 +1176,38 @@
             "reviewPolicies": []
           }
         }
-      ]
+      ],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "dbc7eab1c9ee69111dcba04299821e2e78396420",
+        "protected": true,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/Governance",
       "outcome": "read",
-      "rulesets": []
+      "rulesets": [],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "226f4c160f0eb1664d73b982da9fd20aed19db27",
+        "protected": false,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/grimoirelab-discord",
       "outcome": "read",
-      "rulesets": []
+      "rulesets": [],
+      "defaultBranch": {
+        "outcome": "read",
+        "sha": "d777fa1d0d8daeb5592344b882c10a0cda7ccbbb",
+        "protected": false,
+        "classicProtectionEnabled": false,
+        "classicRequiredContexts": []
+      }
     },
     {
       "repository": "UOR-Foundation/PrismZED",

@@ -128,6 +128,131 @@
           "sourceType": "Repository"
         }
       ]
+    },
+    {
+      "repository": "UOR-Foundation/prismpm",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250428,
+          "name": "governance-6.2-t1",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        },
+        {
+          "id": 25739507,
+          "name": "main: merge queue and required checks",
+          "target": "branch",
+          "enforcement": "disabled",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/website",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250448,
+          "name": "governance-6.2-t3",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/compression",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250397,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        },
+        {
+          "id": 27830594,
+          "name": "main",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/uor-matmul",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250442,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        },
+        {
+          "id": 19910449,
+          "name": "main",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/kappa-distribution",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250408,
+          "name": "governance-6.2-t4",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/UORust",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27757277,
+          "name": "Default Main",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/foundry",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250401,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
+    },
+    {
+      "repository": "UOR-Foundation/community",
+      "outcome": "read",
+      "rulesets": [
+        {
+          "id": 27250396,
+          "name": "governance-6.2-t2",
+          "target": "branch",
+          "enforcement": "active",
+          "sourceType": "Repository"
+        }
+      ]
     }
   ],
   "privateNonArchivedAggregate": {

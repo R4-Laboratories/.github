@@ -1,19 +1,15 @@
 # Foundation default-branch protection census: 2026-11-24
 
-Source: live authenticated GitHub `GET
-/repos/UOR-Foundation/{repo}/branches/main` responses inspected on 2026-11-24.
-This versioned snapshot records API-observed branch status, not independently
-proven enforcement of every required check or review rule.
+Source: authenticated GitHub branch API readback on 2026-11-24.
+This is a snapshot, not proof of effective review and CI enforcement.
 
--  **40 non-archived repositories** were listed by GitHub; **39** have
-  initialized `main` branches and **1** (`standards`) is empty.
--  **29/39** initialized `main` branches reported `protected:true`; **10/39**
-  reported `protected:false`.
--  Nested branch API `required_status_checks.enforcement_level` was `non_admins`
-  for **3/39**, and `off` for **36/39**. This limited branch payload does
-  **not** capture all effective ruleset requirements.
--  These results do **not** imply the other 29 repos comply fully with
-  Foundation CI, review or owner-appointment policies.
+- 40 non-archived repositories were listed by GitHub.
+- 39 initialized `main` branches; one empty repository (`standards`).
+- 29 initialized branches reported `protected:true`.
+- 10 initialized branches reported `protected:false`.
+- The branch payload reported required checks `non_admins` for three branches.
+- It reported required checks `off` for the other 36 initialized branches.
+- This nested field does not capture all effective ruleset requirements.
 
 ## Individual branch readback
 
@@ -63,34 +59,24 @@ website              protected     off
 
 ## Interpretation and validation
 
--  No root branch exists on empty `standards`; owner must decide initialization
-  or retirement rather than treating it as an unprotected, initialized branch.
--  Some repositories use repository or organization rulesets. `protected:true`
-  is not evidence that all required test, reviewer, bypass and tier-specific
-  controls are effective.
--  In an independent readback, 9 of the 10 unprotected repositories had no
-  reported repository ruleset; `uor-comms` had a disabled `Default Main`
-  ruleset.
--  No org ruleset creation, activation, repository settings change or Discord
-  mapping was done by this read-only census.
+- `standards` has no branch. An owner must decide initialization or retirement.
+- `protected:true` does not prove all tier-specific rules are effective.
+- Nine unprotected repos had no reported rulesets; `uor-comms` had a
+  disabled `Default Main` ruleset.
+- This census did not change settings, permissions or Discord mappings.
 
-## Proposed owner-controlled Tier 0 rollout acceptance
+## Owner-controlled Tier 0 rollout acceptance
 
-1.  Confirm authenticated organization Owner acceptance, plan eligibility, and
-   exact target/exclusion scope.
-2.  Create the proposed Tier 0 ruleset **disabled**, using owner-controlled
-   administration; read back configuration and target set.
-3.  Separately authorize activation only after disposable-repository positive
-   and negative testing (force push, delete, normal update).
-4.  Confirm representative pre-existing Tier 1–3 CI/reviewer protections remain
-   intact and one exposed default branch acquires the intended safety floor.
-5.  Repeat this census after activation with observed branch changes, false
-   blocks, bypass behavior and unexpected exclusions.
+1. Obtain authenticated Owner approval, plan eligibility and exact scope.
+2. Install the Tier 0 ruleset disabled and read back its configuration.
+3. Approve activation separately after disposable-repository negative tests.
+4. Prove force-push and branch-deletion refusal without blocking normal writes.
+5. Recheck Tier 1–3 CI and reviews and one previously exposed branch.
+6. Repeat this census and record unexpected exclusions and false blocks.
 
 ## ROI baseline
 
--  Primary protection baseline: **10 exposed initialized default branches**.
--  Record merge latency, CI runner minutes, exceptions, owner interventions and
-  false-positive blocks before and after rollout.
--  Cost savings and time improvements: **NOT_MEASURED**; proposed Tier 0 itself
-  adds no universal CI job.
+- Ten initialized default branches were exposed at baseline.
+- Measure merge latency, CI minutes, interventions and false blocks.
+- Financial benefit and time saved: **NOT_MEASURED**.
+- Proposed Tier 0 adds no universal CI job.

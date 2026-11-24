@@ -1,20 +1,34 @@
 # Default-branch protection baseline
 
-Observed on November 24, 2026.
+Observed November 24, 2026.
 
-GitHub listed 40 non-archived repositories. Of 39 initialized main branches,
-29 reported protected and 10 reported unprotected. The standards repository
-was empty.
+## Coverage
 
-## Exposed repositories
+Non-archived repositories: 40.
+Initialized main branches: 39.
+Protected branches: 29.
+Unprotected branches: 10.
+Empty repository: standards.
 
-Governance, grimoirelab-discord, PrismZED, q, talos, The-Foundry,
-uor-comms, uor-conformance, uor-nanda, and uor-vv.
+## Unprotected branches
 
-## Acceptance
+- Governance
+- grimoirelab-discord
+- PrismZED
+- q
+- talos
+- The-Foundry
+- uor-comms
+- uor-conformance
+- uor-nanda
+- uor-vv
 
-Tier 0 requires authenticated owner approval and separate activation.
-Test both allowed updates and rejected force-push and deletion attempts.
-Retest existing stronger controls before and after deployment.
+## Required validation
 
-Financial and runner-minute ROI is not measured.
+Owner approval precedes any Tier 0 deployment.
+
+Test force-push and deletion refusal on a disposable repository.
+
+Retest stronger repository rules before activation.
+
+Financial and runner-minute ROI: not measured.

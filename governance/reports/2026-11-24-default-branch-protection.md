@@ -9,48 +9,48 @@ Source: live authenticated GitHub `GET /repos/UOR-Foundation/{repo}/branches/mai
 
 ## Individual branch readback
 
-| Repository | Reported main protection | Nested required checks |
-| --- | --- | --- |
-| [.github](https://github.com/UOR-Foundation/.github) | protected | off |
-| [calculator-example](https://github.com/UOR-Foundation/calculator-example) | protected | off |
-| [community](https://github.com/UOR-Foundation/community) | protected | off |
-| [compression](https://github.com/UOR-Foundation/compression) | protected | off |
-| [f1](https://github.com/UOR-Foundation/f1) | protected | off |
-| [foundry](https://github.com/UOR-Foundation/foundry) | protected | off |
-| [foundry-web](https://github.com/UOR-Foundation/foundry-web) | protected | off |
-| [Governance](https://github.com/UOR-Foundation/Governance) | unprotected | off |
-| [grimoirelab-discord](https://github.com/UOR-Foundation/grimoirelab-discord) | unprotected | off |
-| [holo-search](https://github.com/UOR-Foundation/holo-search) | protected | off |
-| [kappa-distribution](https://github.com/UOR-Foundation/kappa-distribution) | protected | off |
-| [kappa-registry](https://github.com/UOR-Foundation/kappa-registry) | protected | non_admins |
-| [lexlean](https://github.com/UOR-Foundation/lexlean) | protected | off |
-| [lexlean-mcp](https://github.com/UOR-Foundation/lexlean-mcp) | protected | non_admins |
-| [malachite-usdc](https://github.com/UOR-Foundation/malachite-usdc) | protected | off |
-| [mcp](https://github.com/UOR-Foundation/mcp) | protected | off |
-| [mnist](https://github.com/UOR-Foundation/mnist) | protected | off |
-| [nest-uor](https://github.com/UOR-Foundation/nest-uor) | protected | off |
-| [ooo](https://github.com/UOR-Foundation/ooo) | protected | off |
-| [prism](https://github.com/UOR-Foundation/prism) | protected | off |
-| [prism-code](https://github.com/UOR-Foundation/prism-code) | protected | off |
-| [prismpm](https://github.com/UOR-Foundation/prismpm) | protected | off |
-| [PrismZED](https://github.com/UOR-Foundation/PrismZED) | unprotected | off |
-| [q](https://github.com/UOR-Foundation/q) | unprotected | off |
-| [standards](https://github.com/UOR-Foundation/standards) | no main | not applicable |
-| [talos](https://github.com/UOR-Foundation/talos) | unprotected | off |
-| [template](https://github.com/UOR-Foundation/template) | protected | non_admins |
-| [The-Foundry](https://github.com/UOR-Foundation/The-Foundry) | unprotected | off |
-| [uor-addr](https://github.com/UOR-Foundation/uor-addr) | protected | off |
-| [uor-comms](https://github.com/UOR-Foundation/uor-comms) | unprotected | off |
-| [uor-conformance](https://github.com/UOR-Foundation/uor-conformance) | unprotected | off |
-| [uor-foundry](https://github.com/UOR-Foundation/uor-foundry) | protected | off |
-| [uor-framework](https://github.com/UOR-Foundation/uor-framework) | protected | off |
-| [uor-jcs-nfc](https://github.com/UOR-Foundation/uor-jcs-nfc) | protected | off |
-| [uor-matmul](https://github.com/UOR-Foundation/uor-matmul) | protected | off |
-| [uor-nanda](https://github.com/UOR-Foundation/uor-nanda) | unprotected | off |
-| [uor-r4](https://github.com/UOR-Foundation/uor-r4) | protected | off |
-| [uor-vv](https://github.com/UOR-Foundation/uor-vv) | unprotected | off |
-| [UORust](https://github.com/UOR-Foundation/UORust) | protected | off |
-| [website](https://github.com/UOR-Foundation/website) | protected | off |
+| Repository                                                                   | Reported main protection | Nested required checks |
+| ---------------------------------------------------------------------------- | ------------------------ | ---------------------- |
+| [.github](https://github.com/UOR-Foundation/.github)                         | protected                | off                    |
+| [calculator-example](https://github.com/UOR-Foundation/calculator-example)   | protected                | off                    |
+| [community](https://github.com/UOR-Foundation/community)                     | protected                | off                    |
+| [compression](https://github.com/UOR-Foundation/compression)                 | protected                | off                    |
+| [f1](https://github.com/UOR-Foundation/f1)                                   | protected                | off                    |
+| [foundry](https://github.com/UOR-Foundation/foundry)                         | protected                | off                    |
+| [foundry-web](https://github.com/UOR-Foundation/foundry-web)                 | protected                | off                    |
+| [Governance](https://github.com/UOR-Foundation/Governance)                   | unprotected              | off                    |
+| [grimoirelab-discord](https://github.com/UOR-Foundation/grimoirelab-discord) | unprotected              | off                    |
+| [holo-search](https://github.com/UOR-Foundation/holo-search)                 | protected                | off                    |
+| [kappa-distribution](https://github.com/UOR-Foundation/kappa-distribution)   | protected                | off                    |
+| [kappa-registry](https://github.com/UOR-Foundation/kappa-registry)           | protected                | non_admins             |
+| [lexlean](https://github.com/UOR-Foundation/lexlean)                         | protected                | off                    |
+| [lexlean-mcp](https://github.com/UOR-Foundation/lexlean-mcp)                 | protected                | non_admins             |
+| [malachite-usdc](https://github.com/UOR-Foundation/malachite-usdc)           | protected                | off                    |
+| [mcp](https://github.com/UOR-Foundation/mcp)                                 | protected                | off                    |
+| [mnist](https://github.com/UOR-Foundation/mnist)                             | protected                | off                    |
+| [nest-uor](https://github.com/UOR-Foundation/nest-uor)                       | protected                | off                    |
+| [ooo](https://github.com/UOR-Foundation/ooo)                                 | protected                | off                    |
+| [prism](https://github.com/UOR-Foundation/prism)                             | protected                | off                    |
+| [prism-code](https://github.com/UOR-Foundation/prism-code)                   | protected                | off                    |
+| [prismpm](https://github.com/UOR-Foundation/prismpm)                         | protected                | off                    |
+| [PrismZED](https://github.com/UOR-Foundation/PrismZED)                       | unprotected              | off                    |
+| [q](https://github.com/UOR-Foundation/q)                                     | unprotected              | off                    |
+| [standards](https://github.com/UOR-Foundation/standards)                     | no main                  | not applicable         |
+| [talos](https://github.com/UOR-Foundation/talos)                             | unprotected              | off                    |
+| [template](https://github.com/UOR-Foundation/template)                       | protected                | non_admins             |
+| [The-Foundry](https://github.com/UOR-Foundation/The-Foundry)                 | unprotected              | off                    |
+| [uor-addr](https://github.com/UOR-Foundation/uor-addr)                       | protected                | off                    |
+| [uor-comms](https://github.com/UOR-Foundation/uor-comms)                     | unprotected              | off                    |
+| [uor-conformance](https://github.com/UOR-Foundation/uor-conformance)         | unprotected              | off                    |
+| [uor-foundry](https://github.com/UOR-Foundation/uor-foundry)                 | protected                | off                    |
+| [uor-framework](https://github.com/UOR-Foundation/uor-framework)             | protected                | off                    |
+| [uor-jcs-nfc](https://github.com/UOR-Foundation/uor-jcs-nfc)                 | protected                | off                    |
+| [uor-matmul](https://github.com/UOR-Foundation/uor-matmul)                   | protected                | off                    |
+| [uor-nanda](https://github.com/UOR-Foundation/uor-nanda)                     | unprotected              | off                    |
+| [uor-r4](https://github.com/UOR-Foundation/uor-r4)                           | protected                | off                    |
+| [uor-vv](https://github.com/UOR-Foundation/uor-vv)                           | unprotected              | off                    |
+| [UORust](https://github.com/UOR-Foundation/UORust)                           | protected                | off                    |
+| [website](https://github.com/UOR-Foundation/website)                         | protected                | off                    |
 
 ## Interpretation and validation
 

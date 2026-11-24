@@ -1,17 +1,23 @@
-# Foundation default-branch protection census: 2026-11-24
+# Foundation default-branch census
 
-Source: authenticated GitHub branch API readback on 2026-11-24.
-This is a snapshot, not proof of effective review and CI enforcement.
+Observed on November 24, 2026.
 
-- 40 non-archived repositories were listed by GitHub.
-- 39 initialized `main` branches; one empty repository (`standards`).
-- 29 initialized branches reported `protected:true`.
-- 10 initialized branches reported `protected:false`.
-- The branch payload reported required checks `non_admins` for three branches.
-- It reported required checks `off` for the other 36 initialized branches.
-- This nested field does not capture all effective ruleset requirements.
+## Coverage
 
-## Individual branch readback
+GitHub listed 40 non-archived Foundation repositories.
+
+Thirty-nine had a main branch. One was empty: standards.
+
+Twenty-nine main branches reported protected.
+Ten main branches reported unprotected.
+
+Three branch responses reported non-admin required-check enforcement.
+The other 36 reported required-check enforcement off.
+
+The branch API does not reveal every effective repository ruleset.
+Protection status alone does not prove governance compliance.
+
+## Repository observations
 
 ```text
 Repository           Protection    Required checks
@@ -57,26 +63,20 @@ UORust               protected     off
 website              protected     off
 ```
 
-## Interpretation and validation
+## Release gate
 
-- `standards` has no branch. An owner must decide initialization or retirement.
-- `protected:true` does not prove all tier-specific rules are effective.
-- Nine unprotected repos had no reported rulesets; `uor-comms` had a
-  disabled `Default Main` ruleset.
-- This census did not change settings, permissions or Discord mappings.
+Tier 0 requires authenticated owner approval before deployment.
 
-## Owner-controlled Tier 0 rollout acceptance
+Deploy in disabled mode first. Verify scope and bypass settings.
 
-1. Obtain authenticated Owner approval, plan eligibility and exact scope.
-2. Install the Tier 0 ruleset disabled and read back its configuration.
-3. Approve activation separately after disposable-repository negative tests.
-4. Prove force-push and branch-deletion refusal without blocking normal writes.
-5. Recheck Tier 1–3 CI and reviews and one previously exposed branch.
-6. Repeat this census and record unexpected exclusions and false blocks.
+Test allowed updates and rejected force-push and deletion attempts.
 
-## ROI baseline
+Activate only after separate approval and negative verification.
 
-- Ten initialized default branches were exposed at baseline.
-- Measure merge latency, CI minutes, interventions and false blocks.
-- Financial benefit and time saved: **NOT_MEASURED**.
-- Proposed Tier 0 adds no universal CI job.
+Recheck the ten exposed branches and existing stronger protections.
+
+## Measurements
+
+Baseline exposed branches: 10.
+
+Financial and runner-minute ROI: not measured.

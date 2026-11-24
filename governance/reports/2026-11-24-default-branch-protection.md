@@ -10,56 +10,7 @@ Source: live authenticated GitHub `GET /repos/UOR-Foundation/{repo}/branches/mai
 ## Individual branch readback
 
 ```text
-R
-e
-p
-o
-s
-i
-t
-o
-r
-y
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
-P
-r
-o
-t
-e
-c
-t
-i
-o
-n
- 
- 
- 
- 
-R
-e
-q
-u
-i
-r
-e
-d
- 
-c
-h
-e
-c
-k
-s
+Repository           Protection    Required checks
 .github              protected     off
 calculator-example   protected     off
 community            protected     off

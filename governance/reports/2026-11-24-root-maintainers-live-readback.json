@@ -1,0 +1,325 @@
+{
+  "schema": "uor.foundation.root-maintainers-live-readback/v2",
+  "observation_date": "2026-11-24",
+  "status": "DIRECT_PUBLIC_DEFAULT_BRANCH_ROOT_TREE_READBACK_NOT_OWNER_APPOINTMENT_CERTIFICATION",
+  "source": "Authenticated GitHub connector: repository inventory and each /git/trees/main REST response",
+  "scope": {
+    "public_repositories": 39,
+    "active_public_repositories": 36,
+    "archived_public_excluded": 3,
+    "private_repositories_aggregate_only": 4,
+    "private_repositories_queried_for_content": false,
+    "private_names_exposed": false
+  },
+  "summary": {
+    "active_public": 36,
+    "present": 16,
+    "absent": 20,
+    "present_percent": 44.4,
+    "prior_2026_11_23_present": 7,
+    "prior_2026_11_23_active_public": 35,
+    "net_file_presence_change": 9,
+    "net_active_public_change": 1,
+    "reviewed_maintainer_appointments": "NOT_VERIFIED",
+    "discord_role_mapping": "NOT_VERIFIED",
+    "required_checks_enforcement": "NOT_MEASURED",
+    "financial_roi": "NOT_MEASURED"
+  },
+  "limitations": [
+    "Separate repository metadata and Git tree readbacks are not atomic across the organization.",
+    "Each row records the SHA returned by its exact default-branch root-tree endpoint, but a later branch update changes what main resolves to.",
+    "File presence is not accepted owner appointment, maintainer appointment, Discord identity verification, CODEOWNERS enforcement or branch-rule proof.",
+    "Private repositories are not enumerated in this public file; aggregate count only.",
+    "This report was assembled from connected GitHub tool reads; the newly added CLI was independently CI-tested with fixtures, not executed as the collection mechanism in this environment."
+  ],
+  "repositories": [
+    {
+      "repository": "UOR-Foundation/ooo",
+      "default_branch": "main",
+      "root_tree_sha": "e3e63db70a3af012b4683a3d9a616ca387bb015c",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "3d09102ef4bf9b57aa2e08132ccff715c373ca26"
+    },
+    {
+      "repository": "UOR-Foundation/.github",
+      "default_branch": "main",
+      "root_tree_sha": "ed2e4de6e230ed7d4ccef3c89db8e57b8583eb1c",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "e2ab1148fe59ff2a2bd6eb6724480daf92a960d3"
+    },
+    {
+      "repository": "UOR-Foundation/prism",
+      "default_branch": "main",
+      "root_tree_sha": "95a2193b9a705796a1452962153b7711844b7ee7",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/uor-framework",
+      "default_branch": "main",
+      "root_tree_sha": "56a5ba3438230efc0266f78eefb9f98b6c69d9e4",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "ecb337863bb7b800310ad660dac55036aeecef45"
+    },
+    {
+      "repository": "UOR-Foundation/website",
+      "default_branch": "main",
+      "root_tree_sha": "3e68e3a6725d81e9e58caeff884d7055af8e8c58",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "9a5347e279469ede6994f6a06086a6a23bab4dec"
+    },
+    {
+      "repository": "UOR-Foundation/uor-addr",
+      "default_branch": "main",
+      "root_tree_sha": "6fbf1cfdbdf07ed851f3832d655df50fe4df8547",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/f1",
+      "default_branch": "main",
+      "root_tree_sha": "2f6ebe43216b2b56514de57c0332bf072008f496",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "16afb8e9e58093cf16cdc319fed057ad60f7924e"
+    },
+    {
+      "repository": "UOR-Foundation/uor-r4",
+      "default_branch": "main",
+      "root_tree_sha": "3d1565c254db67aebb44b654325be12d5298fc08",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/kappa-distribution",
+      "default_branch": "main",
+      "root_tree_sha": "dc076a4e92fc544d87e019a528acd50c22a8b69f",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "0a120ff50878aa33886510c574239d8137a9b3ac"
+    },
+    {
+      "repository": "UOR-Foundation/kappa-registry",
+      "default_branch": "main",
+      "root_tree_sha": "b5e2c1f849f9cb87677c3b3964532d31bc6e87d8",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "71126c44c50aa2d1b5196eb9411c479943353810"
+    },
+    {
+      "repository": "UOR-Foundation/template",
+      "default_branch": "main",
+      "root_tree_sha": "7bac617a78a1f8cf8a855409400baa0d76dd3f7d",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/uor-matmul",
+      "default_branch": "main",
+      "root_tree_sha": "235e6754f2d9ea643cdcd7b7897f46d29c1b9af7",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/malachite-usdc",
+      "default_branch": "main",
+      "root_tree_sha": "601c5eb2fd5f556ceda48d601d67be42dcd01db6",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "f0523583cff7f6edf2a593ae62962945f942bcbc"
+    },
+    {
+      "repository": "UOR-Foundation/nest-uor",
+      "default_branch": "main",
+      "root_tree_sha": "c20931ad4595307f08048bd7caf684fda896c9d0",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "b1195a13dd3a7efe313f7fe10d77f53a63410671"
+    },
+    {
+      "repository": "UOR-Foundation/lexlean",
+      "default_branch": "main",
+      "root_tree_sha": "9b9fc2a058b2acf54c922b2a902158755588fde0",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/prismpm",
+      "default_branch": "main",
+      "root_tree_sha": "068a3b0107dd7c230ab4fc32b57fc9c8de9dc8ee",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/calculator-example",
+      "default_branch": "main",
+      "root_tree_sha": "5051dc6adb18e9ca2b6ae4ca7090e638329831ef",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/uor-foundry",
+      "default_branch": "main",
+      "root_tree_sha": "6fbb5ef41334d5258fa2e95fadcf884075c890c0",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/uor-jcs-nfc",
+      "default_branch": "main",
+      "root_tree_sha": "313d4b7b15b43a2b21f78fbc7ef0e087d34fc1b3",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "5026202131ba736c5e194605fd8bbf496c50ea0a"
+    },
+    {
+      "repository": "UOR-Foundation/Governance",
+      "default_branch": "main",
+      "root_tree_sha": "790f0e0311107d36cc20b2ac382fc6ba9bf6c95c",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "b42ec84a308f15ccd066f144de15b27c9094d454"
+    },
+    {
+      "repository": "UOR-Foundation/foundry-web",
+      "default_branch": "main",
+      "root_tree_sha": "8ddccfeda8a3ec6e1ec3ee576c8ee61acace0b35",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/The-Foundry",
+      "default_branch": "main",
+      "root_tree_sha": "7a9de53cac1202b62afdebaa4485ccccd5299153",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "c220c0653da7de6bc4553d9acef7171a661f8c5c"
+    },
+    {
+      "repository": "UOR-Foundation/compression",
+      "default_branch": "main",
+      "root_tree_sha": "88bfaf1d7ff1709b65c923966a009c9078720665",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/mnist",
+      "default_branch": "main",
+      "root_tree_sha": "515f75f9f01470df8cac095cdc22f5aebcc252c7",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/prism-code",
+      "default_branch": "main",
+      "root_tree_sha": "de841f388404ed7ecea5102df743ba183666afa4",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/mcp",
+      "default_branch": "main",
+      "root_tree_sha": "1cac3402310d695cc3e68bb8faa5c5f78c510333",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/lexlean-mcp",
+      "default_branch": "main",
+      "root_tree_sha": "7e7fed410b140ccf4c7409a41aed79ba489bb80d",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/PrismZED",
+      "default_branch": "main",
+      "root_tree_sha": "a4b39c38e0056a5631a6f49f7fb13d4d1c4b6a9c",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/talos",
+      "default_branch": "main",
+      "root_tree_sha": "bd58675696f26016289fccf54147884d876440e4",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/foundry",
+      "default_branch": "main",
+      "root_tree_sha": "0917e2ad05426aa4eac4cc3ca81a9977cb2bc77f",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/holo-search",
+      "default_branch": "main",
+      "root_tree_sha": "b24b818fdf551e90d0f2b31a774f149a16e8a305",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "f031873ff4fb9204a80c2c8fcf9401703d16b2de"
+    },
+    {
+      "repository": "UOR-Foundation/UORust",
+      "default_branch": "main",
+      "root_tree_sha": "eca7ec2cc35246d3b507bef8ea2154ad77fffb76",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    },
+    {
+      "repository": "UOR-Foundation/community",
+      "default_branch": "main",
+      "root_tree_sha": "95566d96ca6e71721788c9f9be9eb7e0876f1ab3",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "8b23677e7b828a0105b00e3322160307716c02b8"
+    },
+    {
+      "repository": "UOR-Foundation/grimoirelab-discord",
+      "default_branch": "main",
+      "root_tree_sha": "2781d762a9903d300413640e16c17075dbab2975",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "4d1b7b2ca42f0eb4aeaa15f13a8d93236a61c675"
+    },
+    {
+      "repository": "UOR-Foundation/uor-comms",
+      "default_branch": "main",
+      "root_tree_sha": "b16185bdad46541d43c83e98a789ad0913fd6b31",
+      "path": "MAINTAINERS.md",
+      "result": "PRESENT",
+      "git_blob_sha": "70c110adf2f4b77b80d9cfb959155a8bb9fa2e4d"
+    },
+    {
+      "repository": "UOR-Foundation/q",
+      "default_branch": "main",
+      "root_tree_sha": "909972dfc6bd5563e4b38808df7e485b8c75672c",
+      "path": "MAINTAINERS.md",
+      "result": "NOT_FOUND_IN_ROOT_TREE",
+      "git_blob_sha": null
+    }
+  ]
+}
